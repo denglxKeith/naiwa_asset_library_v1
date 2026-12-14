@@ -1,0 +1,22 @@
+{
+  "shot_id": "example_001",
+  "purpose": "搞怪变形关键帧参考示例；尚未生成视频",
+  "character": {
+    "source_family": "奶鼠",
+    "appearance": "马形",
+    "variant": "生肖/物种变形",
+    "reference_asset_ids": [
+      "dot-naiwa-1678"
+    ]
+  },
+  "appearance_to_keep": [
+    "黄色身体",
+    "来源图中的面部比例与绿眼特征",
+    "马形躯干、鬃毛和尾巴"
+  ],
+  "motion_reference_asset_ids": [],
+  "scene_reference_asset_ids": [],
+  "shot_note": "先用该图确定马形版本，再按剧情补同版本动作/侧背面参考。不要自动还原成标准鼠形。",
+  "rights_status": "待核对具体使用许可",
+  "generation_status": "reference_only"
+}

@@ -1,0 +1,475 @@
+{
+  "schema_version": "1.0",
+  "researched_at_utc": "2026-11-13",
+  "scope": "核对东南苦行山＋植物大战僵尸在奶蛙/奶龙二创中的BGM生态；保留准确来源索引，未将无关原曲或MIDI当作目标混编音频。",
+  "summary": {
+    "exact_phrase_is_real_song": true,
+    "best_candidate_id": "dongnan_pvz_rooftop_bili",
+    "best_douyin_candidate_id": "dongnan_pvz_douyin_songqianqi",
+    "item_count": 9,
+    "downloaded_audio_count": 0,
+    "audio_listened_count": 0,
+    "overall_match_limit": "标题、作者、标签和页面时长完成核对；未获取可播放音频文件，未做听觉或波形比对，不能认定所有短视频用的是同一录音。"
+  },
+  "items": [
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "duration_seconds": 180,
+      "listened": false,
+      "download_status": "not_downloaded",
+      "id": "dongnan_pvz_rooftop_bili",
+      "title": "屋顶上的东南山",
+      "aliases": [
+        "屋顶上的东南苦行山",
+        "东南苦行山×Graze the Roof",
+        "东南苦行山＋植物大战僵尸屋顶"
+      ],
+      "category": "BGM混编",
+      "variant": "PVZ屋顶主题混编；具体声音待人工试听核对",
+      "publisher": "橡皮糖还可以",
+      "creator_status": "B站作品发布者已由索引核对；不能仅凭发布账号认定全部曲目权利归属",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1NZScBTEPw/"
+      ],
+      "source_refs": [
+        "turn86search2",
+        "turn86search3",
+        "turn89view1"
+      ],
+      "published_at": "2025-11-30 01:17:13",
+      "published_at_note": "视频详情索引时间；B站搜索卡片显示2025-11-29，可能为时区或索引差异",
+      "duration_evidence": "B站搜索卡片03:00；未取得音频ffprobe",
+      "rights_note": "未查到开放许可或作者公开的独立音频下载；作品可播放页面不等于授予转载、训练或商用权。PVZ原作曲目官方页为all rights reserved。",
+      "match_status": "high_metadata_match_unheard",
+      "notes": [
+        "标题、东南苦行山、植物大战僵尸、graze the roof、屋顶、钢琴标签明确交叉匹配，是用户词组最强候选。",
+        "旧搜索索引保留完整标题“屋顶上的东南苦行山”；当前标题为“屋顶上的东南山”。",
+        "公开视频页与公开metadata API均返回HTTP412，未尝试绕过。",
+        "尚不能证明它与任一抖音切片完全相同，也不能把它与4:05合集屋顶分段合并去重。"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "duration_seconds": null,
+      "listened": false,
+      "download_status": "not_downloaded",
+      "id": "dongnan_pvz_douyin_songqianqi",
+      "title": "你们要的音频 #东南苦行山 #植物大战僵尸 #Pvz #植物大战蒋尸BGM",
+      "aliases": [
+        "植物大战僵尸bgm东南苦行山funk",
+        "植物大战蒋尸BGM"
+      ],
+      "category": "短视频音频原帖索引",
+      "variant": "PVZ相关版本；funk仅为搜索索引扩展词，音频未听核",
+      "publisher": "宋千企nb",
+      "creator_status": "发布者由抖音搜索索引核对；原编曲作者未知",
+      "source_urls": [
+        "https://www.douyin.com/video/7622621148904656569"
+      ],
+      "source_refs": [
+        "turn91search3",
+        "turn89view3"
+      ],
+      "published_at": "2026-03-29 18:23",
+      "rights_note": "未查到开放许可、明确独立下载链接或原混编作者授权。标题“你们要的音频”不能当作可商用或可训练许可。",
+      "match_status": "high_metadata_match_unheard",
+      "notes": [
+        "用户所给两个关键词均出现在视频标题，优先供用户试听确认。",
+        "网页读取只有空内容/JS挑战，普通HTTP请求未得到公开音频URL；未执行挑战、未登录。",
+        "时长未知；不要以其他版本时长代填。"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "duration_seconds": 1784,
+      "listened": false,
+      "download_status": "not_downloaded",
+      "id": "dongnan_pvz_scene_collection",
+      "title": "东南苦行山 但是PVZ各场景合集",
+      "aliases": [
+        "东南苦行山PVZ各场景合集"
+      ],
+      "category": "BGM合集线索",
+      "variant": "白天/泳池/迷雾/屋顶/夜晚/僵王/排山倒海/解密模式/保龄球",
+      "publisher": null,
+      "creator_status": "原发布者和原BV未定位；现有来源是第三方收藏夹与搜索索引",
+      "source_urls": [
+        "https://www.bilibili.com/list/ml738773237",
+        "https://search.bilibili.com/all?keyword=Zombie+on+your+lawn"
+      ],
+      "source_refs": [
+        "turn89view0",
+        "turn86search8"
+      ],
+      "duration_evidence": "搜索卡片29:44；收藏夹九段时长相加一致",
+      "rights_note": "未查到开放许可。收藏夹创建者不是作品作者，不应署为作者。",
+      "match_status": "medium_metadata_match_primary_post_unresolved",
+      "segments": [
+        {
+          "title": "白天",
+          "duration_seconds": 282
+        },
+        {
+          "title": "泳池",
+          "duration_seconds": 205
+        },
+        {
+          "title": "迷雾",
+          "duration_seconds": 222
+        },
+        {
+          "title": "屋顶",
+          "duration_seconds": 245
+        },
+        {
+          "title": "夜晚",
+          "duration_seconds": 178
+        },
+        {
+          "title": "僵王",
+          "duration_seconds": 202
+        },
+        {
+          "title": "排山倒海",
+          "duration_seconds": 122
+        },
+        {
+          "title": "解密模式",
+          "duration_seconds": 214
+        },
+        {
+          "title": "保龄球",
+          "duration_seconds": 114
+        }
+      ],
+      "notes": [
+        "可证实存在比单一屋顶版本更广的PVZ混编生态。",
+        "收藏夹中的屋顶分段4:05与橡皮糖单曲3:00长度不同，需按不同候选保留。",
+        "收藏夹是动态页面，不能作为稳定原帖或下载地址。"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "duration_seconds": 166,
+      "listened": false,
+      "download_status": "not_downloaded",
+      "id": "dongnan_juezhan_chaohu",
+      "title": "决战苦行山",
+      "aliases": [
+        "决战苦行山 #植物大战僵尸配乐 #东南苦行山 #纯音乐"
+      ],
+      "category": "BGM混编线索",
+      "variant": "PVZ决战/纯音乐候选，未听核",
+      "publisher": "巢湖居士CHAOHU",
+      "creator_status": "聚合搜索索引所列发布者；原作者身份未核实",
+      "source_urls": [
+        "https://www.douyin.com/shipin/7629516433642375206"
+      ],
+      "source_refs": [
+        "turn90search0"
+      ],
+      "duration_evidence": "抖音聚合页卡片02:46",
+      "rights_note": "未查到开放许可或独立音频下载。",
+      "match_status": "medium_metadata_match_primary_post_unresolved",
+      "notes": [
+        "页面描述提到@圆形的海、@喜多穿海梦，但@提及不能直接证明编曲作者。",
+        "source_urls为抖音聚合检索页面而不是原视频；不可把该shipin数字改成video数字冒充原帖。"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "duration_seconds": 238,
+      "listened": false,
+      "download_status": "not_downloaded",
+      "id": "dongnan_original_yin",
+      "title": "東南苦行山",
+      "aliases": [
+        "东南苦行山",
+        "東南苦山行",
+        "东南苦山行",
+        "Struggling in the Southeast"
+      ],
+      "category": "原曲溯源",
+      "variant": "殷正洋原唱；不是PVZ混编",
+      "publisher": "殷正洋 / Johnny Yin",
+      "composer": "陳雲山",
+      "lyricist": "陳雲山",
+      "album": "雨中的歉意",
+      "original_release_year": 1986,
+      "source_urls": [
+        "https://www.joox.com/my-zh_cn/album/uemM5Rr2f9IA0Zzzs2MAig==",
+        "https://www.ccr.com.tw/goods/448623",
+        "https://www.youtube.com/watch?v=e7pcmJhbrxc"
+      ],
+      "source_refs": [
+        "turn91view0",
+        "turn91view1",
+        "turn91youtube6",
+        "turn91search0"
+      ],
+      "duration_evidence": "JOOX03:58；此数只对应该服务录音版本",
+      "rights_note": "商业录音，JOOX标VIP；未发现开放许可。原曲词曲、录音与二创编曲是不同的许可对象。",
+      "match_status": "verified_title_provenance_not_pvz_mix",
+      "notes": [
+        "“东南苦行山”不是“苦行僧”的误听。",
+        "部分音乐服务把标题两个字次序记作“东南苦山行”；保留别名方便搜索。",
+        "2010-03-09为JOOX数字版上架时间，不应当成原曲创作或首发年份。",
+        "未下载原录音，也未重现歌词。"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "duration_seconds": 183,
+      "listened": false,
+      "download_status": "not_downloaded",
+      "id": "pvz_graze_roof_original",
+      "title": "Graze the Roof",
+      "aliases": [
+        "植物大战僵尸屋顶BGM",
+        "The Roof Level"
+      ],
+      "category": "PVZ原曲溯源",
+      "variant": "官方原声；不是东南苦行山混编",
+      "publisher": "Laura Shigihara",
+      "composer": "Laura Shigihara",
+      "source_urls": [
+        "https://laurashigihara.bandcamp.com/track/graze-the-roof",
+        "https://laurashigihara.bandcamp.com/album/plants-vs-zombies-soundtrack?t=6"
+      ],
+      "source_refs": [
+        "turn89view2",
+        "turn73search5"
+      ],
+      "duration_evidence": "官方专辑曲目03:03；非ffprobe",
+      "rights_note": "官方Bandcamp明确all rights reserved；$1或更高购买下载，16-bit/44.1kHz。购买录音不自动授予视频配乐、再分发或训练许可。",
+      "match_status": "verified_component_provenance_not_requested_mix",
+      "notes": [
+        "橡皮糖视频使用graze the roof标签，因此此官方曲目用于核对PVZ来源。",
+        "未购买，未从公开试听流抽取媒体。"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "duration_seconds": 228,
+      "listened": false,
+      "download_status": "not_downloaded",
+      "id": "pvz_graze_roof_ingame",
+      "title": "Graze the Roof (In-Game)",
+      "aliases": [
+        "植物大战僵尸屋顶游戏内版本"
+      ],
+      "category": "PVZ原曲溯源",
+      "variant": "官方游戏内版本；不是东南苦行山混编",
+      "publisher": "Laura Shigihara",
+      "composer": "Laura Shigihara",
+      "source_urls": [
+        "https://laurashigihara.bandcamp.com/track/graze-the-roof-in-game",
+        "https://laurashigihara.bandcamp.com/album/plants-vs-zombies-soundtrack?t=6"
+      ],
+      "source_refs": [
+        "turn73search2",
+        "turn73search5"
+      ],
+      "duration_evidence": "官方专辑曲目03:48；非ffprobe",
+      "rights_note": "官方all rights reserved、付费下载；未发现开放再使用许可。",
+      "match_status": "verified_component_provenance_not_requested_mix",
+      "notes": [
+        "与03:03专辑版本分别建索引，避免同名版本混淆。"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "duration_seconds": 97,
+      "listened": false,
+      "download_status": "not_downloaded",
+      "id": "dongnan_midi_190364",
+      "title": "东南苦行山（升key主旋律MIDI）",
+      "aliases": [
+        "东南苦行山.mid"
+      ],
+      "category": "编曲参考MIDI线索",
+      "variant": "单钢琴/升调主旋律；不是PVZ混编",
+      "publisher": null,
+      "source_urls": [
+        "https://www.midishow.com/midi/190364.html"
+      ],
+      "source_refs": [
+        "turn87search6"
+      ],
+      "duration_evidence": "MidiShow页面1分37秒；142音符、2音轨、120bpm",
+      "rights_note": "上传页声称CC0/公共领域/自由使用，但上传者无法仅凭声明消除既有词曲权利；页面把作曲写成殷正洋，与词曲陈云山的多源资料不符，不能当作已完全清权。",
+      "match_status": "related_only_not_requested_mix",
+      "notes": [
+        "未下载；仅作潜在编曲结构参考。",
+        "不可把MIDI当原混编音频交付。"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "duration_seconds": 208,
+      "listened": false,
+      "download_status": "not_downloaded",
+      "id": "dongnan_noteblock",
+      "title": "东南苦行山（Note Block World）",
+      "aliases": [
+        "Minecraft音符盒版"
+      ],
+      "category": "编曲参考工程线索",
+      "variant": "Minecraft音符盒改编；不是PVZ混编",
+      "publisher": "jihanhanhan",
+      "composer": "页面标原作者陈云山",
+      "source_urls": [
+        "https://noteblock.world/song/V2qh6WzRYh"
+      ],
+      "source_refs": [
+        "turn66search0"
+      ],
+      "duration_evidence": "页面3:28；1401notes、4instruments、8layers、3319ticks、15.99t/s",
+      "rights_note": "未查到明确可再分发和衍生使用的开放许可。",
+      "match_status": "related_only_not_requested_mix",
+      "notes": [
+        "网页搜索索引列14KB工程下载线索，普通访问403，未尝试绕过。",
+        "没有获得有效可直接下载的音频或工程。"
+      ]
+    }
+  ],
+  "context_evidence": [
+    {
+      "source_url": "https://zh.moegirl.org.cn/%E5%A5%B6%E9%BE%99",
+      "source_refs": [
+        "turn54search19",
+        "turn69search4",
+        "turn73search21"
+      ],
+      "type": "二手社群百科搜索索引",
+      "claim_summary": "奶龙科普系列被描述为使用PVZ风格的东南苦行山作BGM。",
+      "limits": "这是对奶龙广义二创的社群记述，不能自动证明每一个奶蛙、奶蛋或奶鼠视频使用此曲；页面有JS墙，未作为原作品作者证据。"
+    },
+    {
+      "source_url": "https://www.douyin.com/video/7651569746789586414",
+      "source_refs": [],
+      "type": "奶蛙×PVZ视频生态候选",
+      "claim_summary": "标题《植蛙大战奶尸》并标植物大战僵尸、抽象。",
+      "limits": "未听核配乐，不认定它使用本曲；作者信息待核。"
+    }
+  ],
+  "excluded_or_separate_candidates": [
+    {
+      "title": "东南苦行山×2.0",
+      "url": "https://www.bilibili.com/video/BV1JuKNz5EVr/",
+      "reason": "别名“蛙蛙的小曲”等不足以判定PVZ混编。与屋顶混编分别保留，不计入准确音频命中。"
+    },
+    {
+      "title": "AI青蛙东南苦行山",
+      "url": "https://www.bilibili.com/video/BV1DWbwz1EFx/",
+      "reason": "青蛙、AI翻唱、海岛奇兵标签不能证明奶蛙形象或PVZ编曲。"
+    },
+    {
+      "title": "Graze the Roof by Plaid Umbrella",
+      "url": "https://plaidumbrella.bandcamp.com/track/graze-the-roof",
+      "reason": "虽有免费/name-your-price混编下载，但没有东南苦行山元素证据，不以普通PVZ翻奏替代用户目标。"
+    },
+    {
+      "title": "第三方MP3下载聚合/转换站",
+      "url": null,
+      "reason": "未采用未可靠核对来源的下载站或转换器。"
+    }
+  ],
+  "coverage": [
+    {
+      "platform": "Bilibili",
+      "queries": [
+        "屋顶上的东南山",
+        "屋顶上的东南苦行山 音频",
+        "东南苦行山 PVZ各场景合集",
+        "东南苦行山 橡皮糖还可以"
+      ],
+      "result": "定位明确原视频BV1NZScBTEPw及九场景合集线索。"
+    },
+    {
+      "platform": "Douyin",
+      "queries": [
+        "东南苦行山 植物大战僵尸",
+        "你们要的音频 东南苦行山",
+        "决战苦行山 巢湖居士"
+      ],
+      "result": "定位明确原视频7622621148904656569及决战候选。"
+    },
+    {
+      "platform": "GitHub",
+      "queries": [
+        "东南苦行山",
+        "dongnan music",
+        "东南苦行山 github 音乐"
+      ],
+      "result": "公开repository search中文词12个结果均不相关/噪声；英文0结果。未找到已确认的目标音频开放仓库。此为有限检索结果，不代表全网不存在。"
+    },
+    {
+      "platform": "Web indexed MP3/music links",
+      "queries": [
+        "东南苦行山 植物大战僵尸 mp3",
+        "屋顶上的东南山 下载",
+        "屋顶上的东南山 site:music.163.com"
+      ],
+      "result": "没有得到可靠、无需登录可直接获取的准确混编音频。"
+    },
+    {
+      "platform": "Official original soundtrack",
+      "queries": [
+        "Laura Shigihara Graze the Roof Bandcamp"
+      ],
+      "result": "已核对官方作品名/作者/版本/许可，未购买或下载。"
+    }
+  ],
+  "access_attempts": [
+    {
+      "url": "https://www.bilibili.com/video/BV1NZScBTEPw/",
+      "result": "HTTP412; public webpage not readable",
+      "action": "stopped_no_bypass"
+    },
+    {
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NZScBTEPw",
+      "result": "HTTP412; public metadata request not readable",
+      "action": "stopped_no_bypass"
+    },
+    {
+      "url": "https://www.douyin.com/video/7622621148904656569",
+      "result": "200 HTML JS challenge; web reader0lines; no observed public audio URL",
+      "action": "not_executed_challenge_no_login"
+    },
+    {
+      "url": "https://noteblock.world/song/V2qh6WzRYh",
+      "result": "HTTP403",
+      "action": "stopped_no_bypass"
+    }
+  ],
+  "next_concrete_step": "用已定位的橡皮糖原帖与宋千企nb抖音帖让用户在正常平台试听确认所指版本；拿到作者提供的合法下载或用户有权使用的原文件后，再ffprobe/sha256/听核和节奏标注。",
+  "package_note": "dongnan目录当前只含检索证据和JS页面中间文件，不含音频。不要把HTML或GitHub搜索JSON打包进可用媒体区。"
+}

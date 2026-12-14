@@ -1,0 +1,314 @@
+{
+  "checked_date": "2026-11-13",
+  "scope": "奶蛙及生态（含奶鼠马形等搞怪变体），排除原版奶龙本体；保留风格标签而非仅单一形体",
+  "sources": [
+    {
+      "id": "repo_naiwa_wallpaper",
+      "name": "Nailong-Studio/NaiWa-Wallpaper",
+      "url": "https://github.com/Nailong-Studio/NaiWa-Wallpaper",
+      "site": "https://nailoong-wallpaper.pages.dev/",
+      "source_ref": "turn35view0",
+      "kind": [
+        "图片",
+        "GIF",
+        "视频",
+        "音频",
+        "逐帧动画"
+      ],
+      "characters": [
+        "奶蛙",
+        "奶蛋",
+        "奶蛙风格变体"
+      ],
+      "verified": "已通过GitHub API树及下载assets.json核查387记录/15类别；样本与sidecar来源追踪。",
+      "count": 387,
+      "manifest_url": "https://raw.githubusercontent.com/Nailong-Studio/NaiWa-Wallpaper/main/assets.json",
+      "license": "代码MIT；素材逐项看同名TXT。manifest中124项标MIT，263项仅写见同名.txt；本次不将整个聚合库当作IP已清权。",
+      "value": "大规模结构化收集入口、姿势立绘、短视频与关键帧；可追溯上游。",
+      "caveat": "它将旧名奶龙统一规范为奶蛙，需目视验型；该库自身的授权归纳有推断，仍要保留原始许可。"
+    },
+    {
+      "id": "repo_lin_alg",
+      "name": "lin-alg/NaiLoong（奶-hub）",
+      "url": "https://github.com/lin-alg/NaiLoong",
+      "site": "https://nai-hub.com/",
+      "source_ref": "turn28view1",
+      "kind": [
+        "PNG",
+        "JPG",
+        "GIF",
+        "WebP",
+        "语音",
+        "图集"
+      ],
+      "characters": [
+        "奶蛙",
+        "奶蛋",
+        "奶鼠",
+        "奶猫",
+        "奶鸡",
+        "奶鲸",
+        "奶驼",
+        "奶校徽",
+        "品牌改造等"
+      ],
+      "verified": "已下载全部8份分类JSON，当前共271记录：奶蛙213、奶蛋7、奶校徽22、其他29。官网搜索缓存229是旧快照。",
+      "count": 271,
+      "manifest_url": "https://raw.githubusercontent.com/lin-alg/NaiLoong/main/data/manifest.json",
+      "license": "README：代码MIT；引用图片商业使用需征原作者同意；仓库自带图片可随意使用但须注明来源。两类不能混为一谈。",
+      "value": "比名称暗示更接近奶蛙生态，其他奶科有大量搞怪变体；来源固定到贡献者commit。",
+      "url_resolution": "数据中 owner/<40hex>/<path> 对应 https://raw.githubusercontent.com/<owner>/NaiLoong/<40hex>/<path>，由assets/js/ghimg.js核验。"
+    },
+    {
+      "id": "repo_gyz_3d",
+      "name": "gyz6666/naiwa-static-model",
+      "url": "https://github.com/gyz6666/naiwa-static-model",
+      "site": "https://gyz6666.github.io/naiwa-static-model/",
+      "source_ref": "turn18search0",
+      "kind": [
+        "BLEND",
+        "GLB",
+        "四视图PNG"
+      ],
+      "characters": [
+        "奶蛙"
+      ],
+      "verified": "已下载模型和四视图，哈希与仓库manifest相符；解析GLB：5 meshes、0 skins、0 animations；四视图900×900。目视是奶蛙同人重建。",
+      "asset_urls": [
+        "https://raw.githubusercontent.com/gyz6666/naiwa-static-model/main/naiwa-refined.blend",
+        "https://raw.githubusercontent.com/gyz6666/naiwa-static-model/main/naiwa-refined.glb"
+      ],
+      "license": "LICENSE.md仅供学习、练习、非商业；不授予角色/IP权利；viewer MIT不覆盖模型。",
+      "value": "镜头、视角、体型、遮挡的可编辑参考模型。",
+      "caveat": "无骨骼和动画，不能当成现成动作模型；非经典原图的唯一标准。"
+    },
+    {
+      "id": "repo_lynn_motion",
+      "name": "LynnShaw/naiwa-pet",
+      "url": "https://github.com/LynnShaw/naiwa-pet",
+      "source_ref": "turn7view1",
+      "kind": [
+        "MP4",
+        "438帧WebP",
+        "M4A"
+      ],
+      "characters": [
+        "奶蛙"
+      ],
+      "verified": "API确认438帧；manifest 720×960/30fps。已下载14.6秒H264+AAC原片，首/中/末帧目视：静立、抱头大笑、笑倒。",
+      "asset_urls": [
+        "https://raw.githubusercontent.com/LynnShaw/naiwa-pet/main/naiwa.mp4",
+        "https://raw.githubusercontent.com/LynnShaw/naiwa-pet/main/public/pets/naiwa/manifest.json"
+      ],
+      "license": "检查README和根目录未见明确素材再利用许可；待核权。",
+      "value": "经典动作时间线与关键帧参考。",
+      "caveat": "虽有alpha，白底和边缘残留明显；不是完美抠图。"
+    },
+    {
+      "id": "repo_changlin_motion",
+      "name": "ChanglinY/naiwa",
+      "url": "https://github.com/ChanglinY/naiwa",
+      "source_ref": "turn7view2",
+      "kind": [
+        "1679张PNG动作帧"
+      ],
+      "characters": [
+        "奶蛙"
+      ],
+      "verified": "实查assets/共1679 PNG/71739175字节，crawl/蹲伏/大笑/拖动/转身/坐压/起身等；两个样本已目视确为奶蛙。",
+      "license": "未见明确素材再利用许可。",
+      "value": "更丰富的动作分解候选。",
+      "caveat": "README中“素材为空”过时，与当前树不符；不要仅凭README排除。部分帧有背景，不全是透明。"
+    },
+    {
+      "id": "repo_sandy_pixel",
+      "name": "sandytruant/codex-pet-naiwa",
+      "url": "https://github.com/sandytruant/codex-pet-naiwa",
+      "source_ref": "turn2view2",
+      "kind": [
+        "透明WebP图集",
+        "GIF预览"
+      ],
+      "characters": [
+        "奶蛙像素变体"
+      ],
+      "verified": "README明确1536×2288、8×11、每格192×208；捧腹、托腮、爬行等。",
+      "asset_urls": [
+        "https://raw.githubusercontent.com/sandytruant/codex-pet-naiwa/main/spritesheet.webp"
+      ],
+      "license": "README明确代码和宠物素材以MIT发布；角色基础IP权利另查。",
+      "value": "像素化动画生态变体。",
+      "caveat": "不宜作为经典3D奶蛙的形体标准。"
+    },
+    {
+      "id": "repo_maple_pixel",
+      "name": "Maple498/nai-wa-codex-pet",
+      "url": "https://github.com/Maple498/nai-wa-codex-pet",
+      "source_ref": "turn45view1",
+      "kind": [
+        "透明WebP图集",
+        "GIF预览"
+      ],
+      "characters": [
+        "奶蛙像素变体"
+      ],
+      "verified": "README明确9类动作与16注视方向、192×208单格、透明无背景。",
+      "asset_urls": [
+        "https://raw.githubusercontent.com/Maple498/nai-wa-codex-pet/main/spritesheet.webp"
+      ],
+      "license": "代码MIT；spritesheet.webp及assets中本项目制作像素/预览CC BY 4.0。",
+      "value": "有单独美术许可的状态动画。"
+    },
+    {
+      "id": "repo_tarel_young",
+      "name": "TarelX/Milk-Frog",
+      "url": "https://github.com/TarelX/Milk-Frog",
+      "source_ref": "turn45view2",
+      "kind": [
+        "角色PNG",
+        "精灵表",
+        "连续帧"
+      ],
+      "characters": [
+        "幼年奶蛙变体"
+      ],
+      "verified": "README声明136连续帧、24动作时间线；assets可读取，发布exe内嵌但源码仓库带图。",
+      "license": "README明确代码与仓库素材均由Ti以MIT发布，NOTICE.md有详细范围；仍不等于底层角色IP清权。",
+      "value": "喂奶、洗澡、玩球、看书等生活动作变体；适合生态故事扩展。",
+      "caveat": "幼年形态不是经典成年造型。"
+    },
+    {
+      "id": "repo_liao_motion",
+      "name": "liaosongjie/Codex-Voice-Input",
+      "url": "https://github.com/liaosongjie/Codex-Voice-Input",
+      "source_ref": "turn42view0",
+      "kind": [
+        "PNG动画帧",
+        "WAV"
+      ],
+      "characters": [
+        "奶蛙重制变体"
+      ],
+      "verified": "已直接下载assets/pet/ASSET-NOTICE.md；作者自述源视频/动作/笑声原创，PNG与sounds/laugh.wav按MIT。",
+      "license": "明确资产级MIT声明，著作/来源是作者自述。",
+      "value": "待机/大笑/倾听/躺平循环的来源；Wallpaper已聚合部分，注意重复。"
+    },
+    {
+      "id": "repo_woainiunai",
+      "name": "woainiunai/milk-frog-desktoppet",
+      "url": "https://github.com/woainiunai/milk-frog-desktoppet",
+      "source_ref": "turn1search3",
+      "kind": [
+        "分层PNG",
+        "表情/眼睛/嘴/配件"
+      ],
+      "characters": [
+        "社畜奶蛙果冻变体"
+      ],
+      "verified": "API确认frames_no_face、eyes、pupil、mouth、accessory分层文件。",
+      "license": "根MIT，未见资产特别条款；不应把这一点等同原IP授权。",
+      "value": "表情分层、键鼠手势、装扮的制作参考。"
+    },
+    {
+      "id": "repo_chromoany_icons",
+      "name": "chromoany/naiwa-icons",
+      "url": "https://github.com/chromoany/naiwa-icons",
+      "kind": [
+        "71张1024×1024PNG",
+        "出图参考/设计规范"
+      ],
+      "characters": [
+        "奶蛙粘土图标变体"
+      ],
+      "verified": "已直接下载README与LICENSE全文；final-icons-1024/，包括chatgpt.png、github.png等。",
+      "license": "CC BY-NC-SA 4.0；包含品牌元素的图标还需分别处理品牌权利。",
+      "value": "多道具/多品牌/统一粘土风的生态作品。",
+      "caveat": "RGB圆角底，不是透明角色立绘。"
+    },
+    {
+      "id": "repo_naidan_game",
+      "name": "busgm666-cloud/naidan-slingshot",
+      "url": "https://github.com/busgm666-cloud/naidan-slingshot",
+      "source_ref": "turn1search8",
+      "kind": [
+        "透明PNG",
+        "程序化换色变体"
+      ],
+      "characters": [
+        "奶蛋",
+        "奶蛙"
+      ],
+      "verified": "API和样本确认naidan_idle/back/blink/turn与8色技能变体；目视基础是毛绒睡帽抱枕蛋。",
+      "asset_urls": [
+        "https://raw.githubusercontent.com/busgm666-cloud/naidan-slingshot/main/assets/naidan_idle.png"
+      ],
+      "license": "已读NOTICE：代码MIT，assets/*.png与第三方笑声音频明确排除MIT，作者仅非商业同人使用。",
+      "value": "毛绒奶蛋、颜色/技能/道具的变体生态。",
+      "caveat": "很多立绘来自Wallpaper上游，勿重复计数；不是经典无帽奶蛋。"
+    },
+    {
+      "id": "repo_yugh6",
+      "name": "yugh6/Naiwa",
+      "url": "https://github.com/yugh6/Naiwa",
+      "source_ref": "turn2view1",
+      "kind": [
+        "原图视频素材包.nwp",
+        "WAV",
+        "MP4演示"
+      ],
+      "characters": [
+        "奶蛙"
+      ],
+      "verified": "README说明原视频79–500帧以30fps播放，非生成式重画；仓库含素材.nwp、预览PNG/MP4。",
+      "license": "版权声明要求分享署名；短视频公开发布须先联系作者，未经许可勿用于自媒体公域传播。",
+      "value": "原梗形象与笑声来源线索。",
+      "caveat": "只作来源/待授权索引；本次未运行exe或取.nwp。"
+    },
+    {
+      "id": "repo_marshall_universe",
+      "name": "Marshall-Jimmy/naiwa-universe",
+      "url": "https://github.com/Marshall-Jimmy/naiwa-universe",
+      "source_ref": "turn1search0",
+      "kind": [
+        "本地化网络图",
+        "名画二创",
+        "表情工坊"
+      ],
+      "characters": [
+        "奶蛙",
+        "生态联动"
+      ],
+      "verified": "README说明主图在public/images，svg仅回退；音频可能缺省，需要人确认直链。",
+      "license": "README非商业学习娱乐，引用图/音频权利归各自权利人；未见标准开放素材许可。",
+      "value": "作品创意和场景类别参考。",
+      "caveat": "不能把README的文化起源故事当作权威考据；有网络素材混合来源。"
+    }
+  ],
+  "downloaded_appendix_manifest": "/workspace/scratch/270050e67d12/research_extra/downloads/extra_assets.json",
+  "platform_coverage": {
+    "GitHub": "发现并逐项核实多个有效库",
+    "Gitee": "精确检索未找到已验证有效素材库，不代表不存在",
+    "GitCode_AtomGit": "clcd666/MilkFrogNE能打开但为空仓库，未找到有效素材文件",
+    "HuggingFace": "未验证到奶蛙/奶蛋/奶鼠专用LoRA或干净素材集；Sudabaka/SFDP-Siamese-NET-AI只是通用数据清单中出现奶蛙视频标题，不能称专用数据集",
+    "ModelScope": "精确检索未找到已验证专用模型/素材库",
+    "Civitai": "未取得可核实奶蛙模型卡；FastSDModel对lse14列出奶蛙/MOSS Image LoRA，仅二级站线索，下载/许可/形象都待核"
+  },
+  "false_positives": [
+    {
+      "url": "https://pixai.art/ms/%40naiwa/artworks",
+      "reason": "奶蛙是上传者账户名，很多结果是普通动漫少女，不能按关键词当角色素材"
+    },
+    {
+      "url": "https://gitcode.com/clcd666/MilkFrogNE",
+      "reason": "正文This repository is empty，无素材"
+    },
+    {
+      "url": "https://www.seaart.ai/zhCN/models/detail/7341d696b0684f02b49fbb589be6cb99",
+      "reason": "炭烧奶蛋2023模型，目标角色与视觉未证实，暂不收录"
+    },
+    {
+      "url": "https://github.com/thinkinbig/milky-frog-lite",
+      "reason": "同名代码Agent CLI，不是角色资产库"
+    }
+  ]
+}

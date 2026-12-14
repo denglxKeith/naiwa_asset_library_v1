@@ -1,0 +1,744 @@
+{
+  "checked_at": "2026-11-13",
+  "scope": "欧拉语音家族辨义及奶蛙生态补充声音；不预设 JOJO/猫，不冒称全部录音已试听。",
+  "summary": {
+    "items": 18,
+    "downloaded": 12,
+    "newly_downloaded": 11,
+    "reused_existing": 1,
+    "bytes": 1244011,
+    "source_only": 6
+  },
+  "findings": {
+    "oula": "抖音原帖标题和奶蛋相关评论将“欧拉”与安迪、干巴得、嘎嘎滴辣虾、不知火舞放在同一声音体系。最强候选是ほら/吼啦，尤其ほら、がんばって；具体用户要的短切录音尚待试听核验。",
+    "andi": "repo andi 文件不能仅按共处一个目录而归为欧拉。同一台词合集给“安迪”和“红拉 干巴得”分配了不同时间点；アンディ是 Andy 人名，ほら是独立词。",
+    "ganbadie": "已下载 ganbadie 短音频，但尚未确认开头是否包含ほら，保留候选标签。",
+    "official_comparison": "SNK 官方同角色另版本 WAV 可直接下载，页面给了包含ほら、アンディ、頑張って的文本，作为词句及版本区别证据。不是确认抖音使用的版本。",
+    "laugh": "收集多个来自实际奶蛙桌宠/插件的长短笑声和动作提示版本。保留版本时长及来源，不把文件名“原版”当作溯源结论。",
+    "rights": "公开仓库、代码 MIT、可下载音频分别记录。DevourerM 明确 MIT 不覆盖第三方音视频；liaosongjie 的单个笑声有作者自述原创并 MIT 分发声明。"
+  },
+  "methods": [
+    "网页/搜索索引核对标题、发布者、日期、台词时间点和角色用途",
+    "GitHub commit 固定链接下载原始文件，避免 main 漂移",
+    "ffprobe 核验音频编码/采样率/通道/时长；SHA-256 校验",
+    "无逐耳听辨、无视频音轨抽取、无自动下载付费或登录材料"
+  ],
+  "limitations": [
+    "不能将名称线索等同于声音波形匹配或原作者确认",
+    "部分源帖只可由搜索索引读取，保留直达原帖供用户播放",
+    "闹铃配乐曲名尚未核实，不用通用声音填充",
+    "无法据少数二创仓库估计抖音声音使用频次"
+  ],
+  "items": [
+    {
+      "id": "NAIWA-AUDIO-OULA-01",
+      "title": "安迪｜奶蛙桌宠语音候选",
+      "aliases": [
+        "安迪",
+        "andi",
+        "アンディ"
+      ],
+      "category": "角色短语",
+      "variant": "Diyeego 短音频版",
+      "type": "audio",
+      "format": "mp3",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://github.com/Diyeego/naiwa-pet/blob/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/voice/andi%20%281%29.mp3",
+        "https://github.com/Diyeego/naiwa-pet",
+        "https://www.douyin.com/video/7528321049110400313",
+        "https://news.17173.com/content/03252026/110314583.shtml"
+      ],
+      "source_refs": [
+        "turn68view0",
+        "turn102search0",
+        "turn81search1"
+      ],
+      "download_url": "https://raw.githubusercontent.com/Diyeego/naiwa-pet/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/voice/andi%20%281%29.mp3",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/oula_other/Diyeego__andi_(1).mp3",
+      "downloaded": true,
+      "bytes": 31764,
+      "sha256": "9310b3dd95347f692f3ed86268af42a2ac7877dbacc11ae2cb017d99cdbb449e",
+      "duration_seconds": 1.98525,
+      "codec": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "uploader": "Diyeego/naiwa-pet",
+      "original_creator_confirmed": false,
+      "original_creator_note": "仓库维护者为公开提供者；没有将其当作最早原音频创作者。",
+      "rights_note": "仓库 README 明确“仅用于学习交流，请勿用于商业用途”。未确认音频原始制作者或原始授权；公开仓库可下载不等于音频开放许可。",
+      "match_status": "生态使用已确认；不是已核实的“欧拉”",
+      "notes": "文件名 andi 指向“安迪”。同一抖音语音合集把 0:04 安迪和 0:06 红拉/干巴得列成两个片段，不能把 andi 与欧拉合并。尚未逐耳听辨此文件。",
+      "verification": "已验证下载结果可被 ffprobe 解析为音频，记录编码、时长、通道、字节数和 SHA-256；没有声称做过逐耳内容听辨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-02",
+      "title": "嘎嘎滴辣虾｜奶蛙桌宠短语",
+      "aliases": [
+        "嘎嘎滴辣虾",
+        "噶噶滴辣虾",
+        "gagadilaxia",
+        "かかってらっしゃい"
+      ],
+      "category": "角色短语",
+      "variant": "Diyeego 短音频版",
+      "type": "audio",
+      "format": "mp3",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://github.com/Diyeego/naiwa-pet/blob/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/voice/gagadilaxia.mp3",
+        "https://github.com/Diyeego/naiwa-pet"
+      ],
+      "source_refs": [
+        "turn68view0"
+      ],
+      "download_url": "https://raw.githubusercontent.com/Diyeego/naiwa-pet/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/voice/gagadilaxia.mp3",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/oula_other/Diyeego__gagadilaxia.mp3",
+      "downloaded": true,
+      "bytes": 30929,
+      "sha256": "6d59b6c4f54a86192fc2f17c3f744a0c7b117a468da19d582058f1bcc3cd4713",
+      "duration_seconds": 1.933063,
+      "codec": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "uploader": "Diyeego/naiwa-pet",
+      "original_creator_confirmed": false,
+      "original_creator_note": "仓库维护者为公开提供者；没有将其当作最早原音频创作者。",
+      "rights_note": "仓库 README 明确“仅用于学习交流，请勿用于商业用途”。未确认音频原始制作者或原始授权；公开仓库可下载不等于音频开放许可。",
+      "match_status": "文件名与生态语音家族吻合；具体录音待试听",
+      "notes": "仓库把该文件放在 nai wa 的 voice 目录，用于蓄力随机语音。与嘎jio塞、安迪、干巴得同包；未逐耳确认是否含处理、变速或其他声效。",
+      "verification": "已验证下载结果可被 ffprobe 解析为音频，记录编码、时长、通道、字节数和 SHA-256；没有声称做过逐耳内容听辨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-03",
+      "title": "嘎 jio 塞｜奶蛙桌宠短语",
+      "aliases": [
+        "嘎jio塞",
+        "嘎jio se",
+        "嘎脚塞",
+        "卡脚塞",
+        "gajiaosei",
+        "花蝶扇"
+      ],
+      "category": "角色短语",
+      "variant": "Diyeego 短音频版",
+      "type": "audio",
+      "format": "mp3",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://github.com/Diyeego/naiwa-pet/blob/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/voice/gajiaosei.mp3",
+        "https://github.com/Diyeego/naiwa-pet"
+      ],
+      "source_refs": [
+        "turn68view0"
+      ],
+      "download_url": "https://raw.githubusercontent.com/Diyeego/naiwa-pet/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/voice/gajiaosei.mp3",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/oula_other/Diyeego__gajiaosei.mp3",
+      "downloaded": true,
+      "bytes": 28839,
+      "sha256": "e4c820f6d53500446eb240512e828b0e950fc27ff074e034189f9a67aa4afce5",
+      "duration_seconds": 1.802438,
+      "codec": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "uploader": "Diyeego/naiwa-pet",
+      "original_creator_confirmed": false,
+      "original_creator_note": "仓库维护者为公开提供者；没有将其当作最早原音频创作者。",
+      "rights_note": "仓库 README 明确“仅用于学习交流，请勿用于商业用途”。未确认音频原始制作者或原始授权；公开仓库可下载不等于音频开放许可。",
+      "match_status": "文件名与生态语音家族吻合；具体录音待试听",
+      "notes": "仓库明确用于奶蛙桌宠蓄力语音。不是已核验原始游戏抽取文件；音高、速度和裁剪版本尚待用户试听比对。",
+      "verification": "已验证下载结果可被 ffprobe 解析为音频，记录编码、时长、通道、字节数和 SHA-256；没有声称做过逐耳内容听辨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-04",
+      "title": "干巴得｜“欧拉／吼啦”关联待核验",
+      "aliases": [
+        "干巴得",
+        "干巴爹",
+        "刚把得",
+        "ganbadie",
+        "ほら、がんばって",
+        "欧拉候选",
+        "吼啦候选"
+      ],
+      "category": "角色短语",
+      "variant": "Diyeego 短音频版",
+      "type": "audio",
+      "format": "mp3",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://github.com/Diyeego/naiwa-pet/blob/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/voice/ganbadie.mp3",
+        "https://github.com/Diyeego/naiwa-pet",
+        "https://www.douyin.com/video/7528321049110400313",
+        "https://news.17173.com/content/03252026/110314583.shtml"
+      ],
+      "source_refs": [
+        "turn68view0",
+        "turn102search0",
+        "turn81search1"
+      ],
+      "download_url": "https://raw.githubusercontent.com/Diyeego/naiwa-pet/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/voice/ganbadie.mp3",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/oula_other/Diyeego__ganbadie.mp3",
+      "downloaded": true,
+      "bytes": 30511,
+      "sha256": "ac9798d13e7046bd7300da8ce50ffed20204f1dcd49effe68cc7f70326b12f81",
+      "duration_seconds": 1.906938,
+      "codec": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "uploader": "Diyeego/naiwa-pet",
+      "original_creator_confirmed": false,
+      "original_creator_note": "仓库维护者为公开提供者；没有将其当作最早原音频创作者。",
+      "rights_note": "仓库 README 明确“仅用于学习交流，请勿用于商业用途”。未确认音频原始制作者或原始授权；公开仓库可下载不等于音频开放许可。",
+      "match_status": "欧拉相关家族候选；是否含“ほら”未确认",
+      "notes": "抖音语音合集中 0:06 “红拉 干巴得”连续出现，文本台词表对应 ほら、がんばって。此 repo 文件仅名 ganbadie；尚未听辨是否从“ほら”开始，不把它标成精准欧拉命中。",
+      "verification": "已验证下载结果可被 ffprobe 解析为音频，记录编码、时长、通道、字节数和 SHA-256；没有声称做过逐耳内容听辨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-05",
+      "title": "奶蛙大笑｜桌宠短版",
+      "aliases": [
+        "奶蛙大笑",
+        "捧腹大笑",
+        "laugh"
+      ],
+      "category": "笑声",
+      "variant": "Diyeego 3.474 秒短版",
+      "type": "audio",
+      "format": "mp3",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://github.com/Diyeego/naiwa-pet/blob/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/voice/laugh.mp3",
+        "https://github.com/Diyeego/naiwa-pet"
+      ],
+      "source_refs": [
+        "turn68view0"
+      ],
+      "download_url": "https://raw.githubusercontent.com/Diyeego/naiwa-pet/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/voice/laugh.mp3",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/oula_other/Diyeego__laugh.mp3",
+      "downloaded": true,
+      "bytes": 55588,
+      "sha256": "8b3d8ab1f4d5e06c3efcbc8c63cf0e6c690f108a50ff29924828be332fb138fd",
+      "duration_seconds": 3.47425,
+      "codec": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "uploader": "Diyeego/naiwa-pet",
+      "original_creator_confirmed": false,
+      "original_creator_note": "仓库维护者为公开提供者；没有将其当作最早原音频创作者。",
+      "rights_note": "仓库 README 明确“仅用于学习交流，请勿用于商业用途”。未确认音频原始制作者或原始授权；公开仓库可下载不等于音频开放许可。",
+      "match_status": "生态使用已确认；原始音源未确认",
+      "notes": "README 明确奶蛙的大笑动作与音效配合；保留原文件，不主张这是最早的网上笑声录音。",
+      "verification": "已验证下载结果可被 ffprobe 解析为音频，记录编码、时长、通道、字节数和 SHA-256；没有声称做过逐耳内容听辨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-06",
+      "title": "奶蛙大笑｜桌宠长版",
+      "aliases": [
+        "奶蛙大笑",
+        "laugh"
+      ],
+      "category": "笑声",
+      "variant": "Diyeego 18.019 秒版",
+      "type": "audio",
+      "format": "m4a",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://github.com/Diyeego/naiwa-pet/blob/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/laugh.m4a",
+        "https://github.com/Diyeego/naiwa-pet"
+      ],
+      "source_refs": [
+        "turn68view0"
+      ],
+      "download_url": "https://raw.githubusercontent.com/Diyeego/naiwa-pet/1827c36d2abdca7935858ff11d37f50ec49d13af/naiwa/laugh.m4a",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/oula_other/Diyeego__laugh.m4a",
+      "downloaded": true,
+      "bytes": 145876,
+      "sha256": "5f1946cc4bfd4db07919a095b4aa05344862315c018bcafd66d0c09141219a80",
+      "duration_seconds": 18.018685,
+      "codec": "aac",
+      "sample_rate": 44100,
+      "channels": 2,
+      "uploader": "Diyeego/naiwa-pet",
+      "original_creator_confirmed": false,
+      "original_creator_note": "仓库维护者为公开提供者；没有将其当作最早原音频创作者。",
+      "rights_note": "仓库 README 明确“仅用于学习交流，请勿用于商业用途”。未确认音频原始制作者或原始授权；公开仓库可下载不等于音频开放许可。",
+      "match_status": "生态使用已确认；原始音源未确认",
+      "notes": "与同仓库 3.474 秒 mp3 分开保留：时长不同，尚未做声音相似度或逐耳裁剪比对。",
+      "verification": "已验证下载结果可被 ffprobe 解析为音频，记录编码、时长、通道、字节数和 SHA-256；没有声称做过逐耳内容听辨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-07",
+      "title": "奶蛙完成提示大笑",
+      "aliases": [
+        "奶蛙大笑",
+        "任务完成",
+        "complete laugh"
+      ],
+      "category": "笑声",
+      "variant": "DevourerM 插件 3.631 秒版",
+      "type": "audio",
+      "format": "mp3",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://github.com/DevourerM/dsh-naiwa-theme/blob/e25421d9247aceecdc97852091991708a5897df0/assets/naiwa-complete-laugh.mp3",
+        "https://github.com/DevourerM/dsh-naiwa-theme"
+      ],
+      "source_refs": [
+        "turn71view1",
+        "turn84view1"
+      ],
+      "download_url": "https://raw.githubusercontent.com/DevourerM/dsh-naiwa-theme/e25421d9247aceecdc97852091991708a5897df0/assets/naiwa-complete-laugh.mp3",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/oula_other/DevourerM__naiwa-complete-laugh.mp3",
+      "downloaded": true,
+      "bytes": 44096,
+      "sha256": "35a4136aaf70959a4d358c62a54d5e38bd57461e071ae323d7a28ee78d2ffb99",
+      "duration_seconds": 3.63102,
+      "codec": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "uploader": "DevourerM/dsh-naiwa-theme",
+      "original_creator_confirmed": false,
+      "original_creator_note": "仓库维护者为公开提供者；没有将其当作最早原音频创作者。",
+      "rights_note": "ASSETS_NOTICE 明确：音效剪辑自网络视频；MIT 只适用于原创插件代码，不重新许可角色或第三方音视频。非商业同人项目。",
+      "match_status": "社区二创用法已确认",
+      "notes": "README 说明完成请求时播放大笑；ASSETS_NOTICE 说明音效剪自网络视频。属于有明确奶蛙用途的短声音，不能由此认定抖音使用频次。",
+      "verification": "已验证下载结果可被 ffprobe 解析为音频，记录编码、时长、通道、字节数和 SHA-256；没有声称做过逐耳内容听辨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-08",
+      "title": "奶蛙开始爬行提示音",
+      "aliases": [
+        "奶蛙爬行",
+        "crawl",
+        "开始提示"
+      ],
+      "category": "动作提示音",
+      "variant": "DevourerM 插件 1.489 秒版",
+      "type": "audio",
+      "format": "mp3",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://github.com/DevourerM/dsh-naiwa-theme/blob/e25421d9247aceecdc97852091991708a5897df0/assets/naiwa-send-crawl.mp3",
+        "https://github.com/DevourerM/dsh-naiwa-theme"
+      ],
+      "source_refs": [
+        "turn71view1",
+        "turn84view1"
+      ],
+      "download_url": "https://raw.githubusercontent.com/DevourerM/dsh-naiwa-theme/e25421d9247aceecdc97852091991708a5897df0/assets/naiwa-send-crawl.mp3",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/oula_other/DevourerM__naiwa-send-crawl.mp3",
+      "downloaded": true,
+      "bytes": 18392,
+      "sha256": "2286de812e735ffc2e5f9a712ad534ad5d8aaba6d95df4095de762b9560ec586",
+      "duration_seconds": 1.48898,
+      "codec": "mp3",
+      "sample_rate": 44100,
+      "channels": 1,
+      "uploader": "DevourerM/dsh-naiwa-theme",
+      "original_creator_confirmed": false,
+      "original_creator_note": "仓库维护者为公开提供者；没有将其当作最早原音频创作者。",
+      "rights_note": "ASSETS_NOTICE 明确：音效剪辑自网络视频；MIT 只适用于原创插件代码，不重新许可角色或第三方音视频。非商业同人项目。",
+      "match_status": "社区二创用法已确认",
+      "notes": "README 说明发出请求时播放短爬行声音。收录为角色动作配音参考；未确认它在抖音中的原始名字。",
+      "verification": "已验证下载结果可被 ffprobe 解析为音频，记录编码、时长、通道、字节数和 SHA-256；没有声称做过逐耳内容听辨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-09",
+      "title": "奶蛙桌宠动画音轨",
+      "aliases": [
+        "奶蛙音轨",
+        "桌宠",
+        "audio.m4a"
+      ],
+      "category": "动画原声",
+      "variant": "LynnShaw 14.581 秒版",
+      "type": "audio",
+      "format": "m4a",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://github.com/LynnShaw/naiwa-pet/blob/fe2523d6409bf7ac4fa58ef95aa5fdefdf5a9765/public/pets/naiwa/audio.m4a",
+        "https://github.com/LynnShaw/naiwa-pet"
+      ],
+      "source_refs": [
+        "turn71view2"
+      ],
+      "download_url": "https://raw.githubusercontent.com/LynnShaw/naiwa-pet/fe2523d6409bf7ac4fa58ef95aa5fdefdf5a9765/public/pets/naiwa/audio.m4a",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/oula_other/LynnShaw__audio.m4a",
+      "downloaded": true,
+      "bytes": 79554,
+      "sha256": "88221c017b4dc918b4fce6b415b08ff24489b4aa80da951d0776d5c3ee5ec90d",
+      "duration_seconds": 14.580998,
+      "codec": "aac",
+      "sample_rate": 44100,
+      "channels": 2,
+      "uploader": "LynnShaw/naiwa-pet",
+      "original_creator_confirmed": false,
+      "original_creator_note": "仓库维护者为公开提供者；没有将其当作最早原音频创作者。",
+      "rights_note": "公开仓库可以读取文件，但未找到可独立确认覆盖该网络音轨的开放许可；原音频权利人与最早发布者未确认。",
+      "match_status": "仓库与动画关联已确认；原始音源未确认",
+      "notes": "README 说明音轨由 naiwa.mp4 提取。没有逐耳确认是原始笑声、混音还是别的衍生音轨。",
+      "verification": "已验证下载结果可被 ffprobe 解析为音频，记录编码、时长、通道、字节数和 SHA-256；没有声称做过逐耳内容听辨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-10",
+      "title": "奶蛙“原版笑声”WAV（仓库命名）",
+      "aliases": [
+        "奶蛙大笑",
+        "原版笑声",
+        "捧腹大笑"
+      ],
+      "category": "笑声",
+      "variant": "yugh6 14.113 秒 WAV 版",
+      "type": "audio",
+      "format": "wav",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://github.com/yugh6/Naiwa/blob/72c763fe1349fb08a06f976e1709f4f5f80e09c7/%E5%8E%9F%E7%89%88%E7%AC%91%E5%A3%B0.wav",
+        "https://github.com/yugh6/Naiwa"
+      ],
+      "source_refs": [
+        "turn65view0"
+      ],
+      "download_url": "https://raw.githubusercontent.com/yugh6/Naiwa/72c763fe1349fb08a06f976e1709f4f5f80e09c7/%E5%8E%9F%E7%89%88%E7%AC%91%E5%A3%B0.wav",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/oula_other/yugh6__原版笑声.wav",
+      "downloaded": true,
+      "bytes": 622482,
+      "sha256": "e808f6f932abfb81e7104eb1c586fe6c828bda5db4ef62e52e0638a64a01fdfa",
+      "duration_seconds": 14.113469,
+      "codec": "pcm_s16le",
+      "sample_rate": 22050,
+      "channels": 1,
+      "uploader": "yugh6/Naiwa",
+      "original_creator_confirmed": false,
+      "original_creator_note": "仓库维护者为公开提供者；没有将其当作最早原音频创作者。",
+      "rights_note": "公开仓库可以读取文件，但未找到可独立确认覆盖该网络音轨的开放许可；原音频权利人与最早发布者未确认。",
+      "match_status": "仓库用法已确认；“原版”为文件名而非溯源结论",
+      "notes": "README 明确来自奶蛙视频音轨。文件名使用“原版”，本研究不据此断言它就是最早原录音。",
+      "verification": "已验证下载结果可被 ffprobe 解析为音频，记录编码、时长、通道、字节数和 SHA-256；没有声称做过逐耳内容听辨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-11",
+      "title": "不知火舞官方语音｜ほらほら…頑張って（异版本对照）",
+      "aliases": [
+        "ほらほら",
+        "ほら",
+        "アンディ",
+        "頑張って",
+        "吼啦",
+        "欧拉语音家族比较"
+      ],
+      "category": "官方版本对照",
+      "variant": "SNK 饿狼传说老虎机官方下载版",
+      "type": "audio",
+      "format": "wav",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://slot.snk-corp.co.jp/official/garou/download/voice.html"
+      ],
+      "source_refs": [
+        "turn81search0",
+        "turn82view0"
+      ],
+      "download_url": "https://slot.snk-corp.co.jp/official/garou/download/voice/mai01.wav",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/oula_other/SNK__mai01_official_comparison.wav",
+      "downloaded": true,
+      "bytes": 76476,
+      "sha256": "b2d606e30995827f1386fb5c9af18c40a2f655f8c15b3b74894caacb5d59561e",
+      "duration_seconds": 4.75225,
+      "codec": "pcm_u8",
+      "sample_rate": 16000,
+      "channels": 1,
+      "uploader": "SNK official Garou slot download",
+      "original_creator_confirmed": false,
+      "original_creator_note": "原始游戏角色来源为 SNK；此官方发布页本身已确认。配音演员未在本次页面核实。",
+      "rights_note": "SNK 官方提供下载，但未见开放再使用、改编或商业许可。著作权信息为 SNK PLAYMORE；官方可下载不等于公有领域。",
+      "match_status": "官方同角色台词已确认；不是已确认的抖音录音",
+      "notes": "官方语音页把此 WAV 标为不知火舞，并给出“ほらほら、どうしたの、アンディ、頑張って！”文本。用于证明ほら与アンディ是不同词；游戏版本、演绎和句子较长，不能替代用户要找的抖音短切版本。",
+      "verification": "已验证下载结果可被 ffprobe 解析为音频，记录编码、时长、通道、字节数和 SHA-256；没有声称做过逐耳内容听辨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-12",
+      "title": "奶蛙桌宠笑声｜作者声明原创 MIT 版",
+      "aliases": [
+        "奶蛙笑声",
+        "MIT",
+        "桌宠音效"
+      ],
+      "category": "笑声",
+      "variant": "liaosongjie 1.8 秒原创声明版",
+      "type": "audio",
+      "format": "wav",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://github.com/liaosongjie/Codex-Voice-Input/blob/1737c34388a24330f526fc522bbd458c46d3e78c/assets/pet/sounds/laugh.wav",
+        "https://github.com/liaosongjie/Codex-Voice-Input/blob/1737c34388a24330f526fc522bbd458c46d3e78c/assets/pet/ASSET-NOTICE.md"
+      ],
+      "source_refs": [],
+      "download_url": "https://raw.githubusercontent.com/liaosongjie/Codex-Voice-Input/1737c34388a24330f526fc522bbd458c46d3e78c/assets/pet/sounds/laugh.wav",
+      "local_path": "/workspace/scratch/270050e67d12/research_extra/audio/奶蛙-桌宠笑声.wav",
+      "downloaded": true,
+      "bytes": 79504,
+      "sha256": "02b5bb454c09fdfc9c1123646fbe80fd12db2fd878dcb5b66180cb71e317bb63",
+      "duration_seconds": 1.8,
+      "codec": "pcm_s16le",
+      "sample_rate": 22050,
+      "channels": 1,
+      "uploader": "liaosongjie/Codex-Voice-Input",
+      "original_creator_confirmed": false,
+      "original_creator_note": "ASSET-NOTICE 中维护者自述为原视频、动画和笑声作者；未做外部独立验证。",
+      "rights_note": "ASSET-NOTICE 明确将其作者声称原创的视频衍生 PNG 和 sounds/laugh.wav 按仓库 MIT 分发。只记录该文件的许可声明，不由此扩张到其他笑声版本或奶蛙角色整体。",
+      "match_status": "仓库原创及 MIT 声明可查；不是已确认的抖音原声",
+      "notes": "复用 root 已下载文件；避免重复存储。版权/原作身份为作者声明层级。",
+      "verification": "已重新核验文件 SHA-256、时长、编码；本次通过原始 ASSET-NOTICE 文本核实授权描述。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-R01",
+      "title": "不知火舞语音合集｜0:04 安迪 / 0:06 红拉干巴得",
+      "aliases": [
+        "安迪",
+        "欧拉候选",
+        "吼啦",
+        "红拉",
+        "干巴得",
+        "花蝶扇"
+      ],
+      "category": "语音对照原帖",
+      "variant": "2025 抖音台词合集",
+      "type": "audio",
+      "format": "reference",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://www.douyin.com/video/7528321049110400313"
+      ],
+      "source_refs": [
+        "turn102search0"
+      ],
+      "archive_page": "https://www.douyin.com/video/7528321049110400313",
+      "download_url": null,
+      "local_path": null,
+      "downloaded": false,
+      "sha256": null,
+      "duration_seconds": null,
+      "uploader": "亓",
+      "published_at": "2025-07-18 15:30",
+      "original_creator_confirmed": false,
+      "rights_note": "原帖可访问/试听不等于开放使用授权；未见单独音轨开放许可。",
+      "match_status": "欧拉候选家族的强上下文；具体用户版本待试听",
+      "notes": "题目为“#王者荣耀 #王者荣耀英雄语音台词 不知火舞语音#抖音农学院”。作者赞过的时间点评论分别列出 0:04 安迪、0:06 红拉 干巴得、0:16 噶揪伞。区分了 andi 和 hora，不是作者官方逐字转录。",
+      "verification": "核对公开搜索索引中的原帖标题、发布者和文本信息；没有下载视频或提取音轨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-R02",
+      "title": "《大头安迪小头欧拉》｜不知火舞音系二创",
+      "aliases": [
+        "大头安迪小头欧拉",
+        "欧拉",
+        "干巴得",
+        "嘎嘎滴拉虾"
+      ],
+      "category": "用法原帖",
+      "variant": "大头儿子小头爸爸跨界二创",
+      "type": "audio",
+      "format": "reference",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://www.douyin.com/video/7617798829308901755"
+      ],
+      "source_refs": [
+        "turn58search2",
+        "turn60search4",
+        "turn76search7"
+      ],
+      "archive_page": "https://www.douyin.com/video/7617798829308901755",
+      "download_url": null,
+      "local_path": null,
+      "downloaded": false,
+      "sha256": null,
+      "duration_seconds": null,
+      "uploader": "坤脸超人",
+      "published_at": "2026-03-16 18:30",
+      "original_creator_confirmed": false,
+      "rights_note": "原帖可访问/试听不等于开放使用授权；未见单独音轨开放许可。",
+      "match_status": "欧拉与不知火舞音系关系的直接标题证据",
+      "notes": "标题串联“大头安迪小头欧拉”“一对干巴得，嘎嘎滴拉虾”和“不知火舞”话题。属于音系关联证据，不证明与奶蛙每条视频同一录音。",
+      "verification": "核对公开搜索索引中的原帖标题、发布者和文本信息；没有下载视频或提取音轨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-R03",
+      "title": "冰脚奶弟二创｜评论中的“奶蛋：欧拉，嘎巴爹”",
+      "aliases": [
+        "奶蛋欧拉",
+        "奶弟",
+        "嘎巴爹",
+        "欧拉"
+      ],
+      "category": "生态用法原帖",
+      "variant": "奶蛙/奶蛋生态短视频",
+      "type": "audio",
+      "format": "reference",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://www.douyin.com/video/7685242593709804243"
+      ],
+      "source_refs": [
+        "turn57search2",
+        "turn58search1"
+      ],
+      "archive_page": "https://www.douyin.com/video/7685242593709804243",
+      "download_url": null,
+      "local_path": null,
+      "downloaded": false,
+      "sha256": null,
+      "duration_seconds": null,
+      "uploader": "忧郁奶龙吃爆辣火鸡面",
+      "published_at": "2026-09-14 12:26",
+      "original_creator_confirmed": false,
+      "rights_note": "原帖可访问/试听不等于开放使用授权；未见单独音轨开放许可。",
+      "match_status": "奶蛋生态与欧拉口令有可查评论关联",
+      "notes": "原题“你不能冲走冰脚奶弟呀 他会伤心的，然后他会哭的呀#抽象 #剪映 #粘人 #可爱”。可见评论写“我：奶蛋，我害怕…奶蛋：欧拉，嘎巴爹”。属于观众评论证据，不等于已听辨实际音轨。",
+      "verification": "核对公开搜索索引中的原帖标题、发布者和文本信息；没有下载视频或提取音轨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-R04",
+      "title": "⚡MC赤石音乐⚡《奶爱》DJ版纯享",
+      "aliases": [
+        "奶爱",
+        "雨爱 DJ",
+        "奶蛙欢笑",
+        "奶蛙音乐"
+      ],
+      "category": "舞曲与音乐二创",
+      "variant": "恒憬 MC 奶蛙改编版",
+      "type": "audio",
+      "format": "reference",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1XSbA6qEVM/",
+        "https://www.bilibili.com/video/BV1Zxt16FEXT/",
+        "https://www.bilibili.com/video/BV1hk396YEuG/"
+      ],
+      "source_refs": [
+        "turn101search2",
+        "turn100search0",
+        "turn101search3"
+      ],
+      "archive_page": "https://www.bilibili.com/video/BV1XSbA6qEVM/",
+      "download_url": null,
+      "local_path": null,
+      "downloaded": false,
+      "sha256": null,
+      "duration_seconds": 54,
+      "uploader": "恒憬",
+      "published_at": "2026-09-07 16:51:27",
+      "original_creator_confirmed": false,
+      "rights_note": "原帖可访问/试听不等于开放使用授权；未见单独音轨开放许可。",
+      "match_status": "奶蛙化音乐改编用法已获作者描述支持",
+      "notes": "同作者前帖《全MC最高兴的音乐》（2026-09-05）明确称《雨爱》DJ 版来自 @一只平凡的小牧师 BV1hk396YEuG，作者本人做奶蛙化改编。将编曲来源与奶蛙二创者分开；只收原帖，不下载整首音乐。",
+      "verification": "核对公开搜索索引中的原帖标题、发布者和文本信息；没有下载视频或提取音轨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-R05",
+      "title": "早期奶蛙 AI 变形闹铃｜曲名待核实",
+      "aliases": [
+        "奶蛙变形",
+        "闹铃配乐",
+        "手机闹钟"
+      ],
+      "category": "待溯源线索",
+      "variant": "2025 年初变形配乐描述",
+      "type": "audio",
+      "format": "reference",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://naiwahub.com/zh/about"
+      ],
+      "source_refs": [
+        "turn101search4",
+        "turn102search1"
+      ],
+      "archive_page": "https://naiwahub.com/zh/about",
+      "download_url": null,
+      "local_path": null,
+      "downloaded": false,
+      "sha256": null,
+      "duration_seconds": null,
+      "uploader": "Naiwa Hub（考据汇编）",
+      "published_at": null,
+      "original_creator_confirmed": false,
+      "rights_note": "原帖可访问/试听不等于开放使用授权；未见单独音轨开放许可。",
+      "match_status": "仅存在手机闹铃描述；曲名和音源未确认",
+      "notes": "Naiwa Hub 时间线提到 2025 年初奶蛙 AI 变形短片配手机闹铃。未查到能确证具体铃声名称的原帖，不将任何通用铃声冒充成该音源。此项只作待办线索，非可用素材。",
+      "verification": "核对公开搜索索引中的原帖标题、发布者和文本信息；没有下载视频或提取音轨。",
+      "semantic_listening_performed": false
+    },
+    {
+      "id": "NAIWA-AUDIO-OULA-R06",
+      "title": "【语音音效】欧拉连打 无击打音｜JOJO 歧义项",
+      "aliases": [
+        "欧拉连打",
+        "JOJO",
+        "ORA"
+      ],
+      "category": "检索歧义排除",
+      "variant": "JOJO 连打版",
+      "type": "audio",
+      "format": "reference",
+      "series_id": "naiwa-audio",
+      "series_name": "奶蛙生态声音",
+      "source_urls": [
+        "https://www.bilibili.com/video/BV1gf4y1b7Wz/"
+      ],
+      "source_refs": [
+        "turn81search9"
+      ],
+      "archive_page": "https://www.bilibili.com/video/BV1gf4y1b7Wz/",
+      "download_url": null,
+      "local_path": null,
+      "downloaded": false,
+      "sha256": null,
+      "duration_seconds": null,
+      "uploader": "FatalENGINE_千镜",
+      "published_at": "2021-06-30 13:56:19",
+      "original_creator_confirmed": false,
+      "rights_note": "原帖标注未经作者授权禁止转载；没有开放音轨许可。",
+      "match_status": "名称相同但没有本次奶蛙语境匹配证据",
+      "notes": "保留为检索歧义说明；不得作为用户“欧拉”的默认答案。未下载。",
+      "verification": "核对公开搜索索引中的原帖标题、发布者和文本信息；没有下载视频或提取音轨。",
+      "semantic_listening_performed": false
+    }
+  ]
+}

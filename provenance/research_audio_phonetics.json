@@ -1,0 +1,463 @@
+{
+  "created_at_utc": "2026-11-13T13:19:42.199239+00:00",
+  "scope": "奶蛙/奶蛋生态中嘎jio se、噶噶滴辣虾及欧拉候选的原始游戏语音来源对照；奶蛙加工版由另一研究文件收录",
+  "downloaded_audio_count": 9,
+  "downloaded_bytes": 2731603,
+  "all_audio_listened": false,
+  "review_limitations": [
+    "本研究未听取音频，也没有用户目标声音样本；短语对应建立在可读取的页面文字、文件链接标签及跨来源共现上。",
+    "ffprobe检验仅证明文件可解析、格式与时长，不证明内容或具体版本一致。",
+    "original_game_voice与奶蛙变速/混剪版分开保留；不能将谐音名当唯一歌曲名称。",
+    "GameBanana许可仅记录其模组页面声明，未扩张为第三方原声的授权。"
+  ],
+  "items": [
+    {
+      "id": "mai_kakatte_rasshai_original",
+      "title": "放马过来｜噶噶滴辣虾的原句来源对照",
+      "aliases": [
+        "噶噶滴辣虾",
+        "嘎嘎滴辣虾",
+        "嘎嘎迪拉塞",
+        "かかってらっしゃい",
+        "Kakatte rasshai"
+      ],
+      "category": "game_voice_source_reference",
+      "variant": "original_game_voice_明媚烈焰_untouched_download",
+      "source_urls": [
+        "https://zuiqu.net/928.html",
+        "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220414/16499312319021.mp3",
+        "https://news.17173.com/content/03252026/110314583.shtml",
+        "https://gamebanana.com/mods/674684",
+        "https://www.douyin.com/video/7613786134603422821"
+      ],
+      "download_url": "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220414/16499312319021.mp3",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/phonetics/original_voice/mai_kakatte_rasshai_original.mp3",
+      "sha256": "4ae67989d006ab3e7e9d0fdcbdca716b0eee7daa69315559b5cce0fe764be2fc",
+      "duration_seconds": 1.544,
+      "rights_note": "未发现该音频的开放许可。公开可访问的腾讯游戏CDN文件不等于开源、免版权或可商用素材；语音索引站的转载/侵权删除声明亦非授权。按原游戏录音来源对照存档，录音及角色相关权利仍需另核。",
+      "match_status": "phrase_family_supported_exact_user_recording_unconfirmed",
+      "listened": false,
+      "notes": "公开语音索引将该文件标为放马过来；日语かかってらっしゃい与嘎嘎滴辣虾的空耳对应有文字证据。其奶蛙版、音乐版、变速版应另外记录。",
+      "bytes": 33295,
+      "format": "mp3",
+      "codec": "mp3",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "author": "《王者荣耀》游戏语音；腾讯游戏CDN。索引发布者朝夕忆浅并非已确认录音权利人。",
+      "inspection": "source_page_read_and_public_link_followed; downloaded; ffprobe_verified; no_auditory_review",
+      "web_refs": [
+        "turn92view0",
+        "turn103view2"
+      ]
+    },
+    {
+      "id": "mai_andy_original",
+      "title": "安迪｜不知火舞原游戏语音",
+      "aliases": [
+        "安迪",
+        "アンディ",
+        "Andy"
+      ],
+      "category": "game_voice_source_reference",
+      "variant": "original_game_voice_明媚烈焰_untouched_download",
+      "source_urls": [
+        "https://zuiqu.net/928.html",
+        "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220414/16499312521160.mp3",
+        "https://news.17173.com/content/03252026/110314583.shtml",
+        "https://gamebanana.com/mods/674684"
+      ],
+      "download_url": "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220414/16499312521160.mp3",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/phonetics/original_voice/mai_andy_original.mp3",
+      "sha256": "85c4f65cca0079ec726bfb94f768afbde668616693e73ae10f0cf898a00939da",
+      "duration_seconds": 1.472,
+      "rights_note": "未发现该音频的开放许可。公开可访问的腾讯游戏CDN文件不等于开源、免版权或可商用素材；语音索引站的转载/侵权删除声明亦非授权。按原游戏录音来源对照存档，录音及角色相关权利仍需另核。",
+      "match_status": "related_ecosystem_phrase_source_reference",
+      "listened": false,
+      "notes": "安迪作为奶蛙模组二技能语音有明确文字记录。该文件是腾讯CDN来源对照，未证明与每个奶蛙安迪切片是同一录音。",
+      "bytes": 32168,
+      "format": "mp3",
+      "codec": "mp3",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "author": "《王者荣耀》游戏语音；腾讯游戏CDN。索引发布者朝夕忆浅并非已确认录音权利人。",
+      "inspection": "source_page_read_and_public_link_followed; downloaded; ffprobe_verified; no_auditory_review",
+      "web_refs": [
+        "turn92view0",
+        "turn103view2"
+      ]
+    },
+    {
+      "id": "mai_hora_ganbatte_original",
+      "title": "来啊，加油｜欧拉候选原句来源对照",
+      "aliases": [
+        "ほら、がんばって",
+        "Hora ganbatte",
+        "吼啦，刚把得",
+        "齁辣干巴爹",
+        "欧拉（待用户声音对照）"
+      ],
+      "category": "game_voice_source_reference",
+      "variant": "original_game_voice_明媚烈焰_untouched_download",
+      "source_urls": [
+        "https://zuiqu.net/928.html",
+        "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497342098720.wav",
+        "https://news.17173.com/content/03252026/110314583.shtml",
+        "https://gamebanana.com/mods/674684",
+        "https://www.douyin.com/video/7685242593709804243"
+      ],
+      "download_url": "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497342098720.wav",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/phonetics/original_voice/mai_hora_ganbatte_original.wav",
+      "sha256": "dc6882296fbca1623d345fc35ddeb761d5fb0b0ab36a9b1f8ac0c4406ceeba64",
+      "duration_seconds": 1.982086,
+      "rights_note": "未发现该音频的开放许可。公开可访问的腾讯游戏CDN文件不等于开源、免版权或可商用素材；语音索引站的转载/侵权删除声明亦非授权。按原游戏录音来源对照存档，录音及角色相关权利仍需另核。",
+      "match_status": "candidate_for_oula_not_confirmed",
+      "listened": false,
+      "notes": "原句为来啊，加油；17173 写ほら、がんばって及吼啦，刚把得。奶蛙模组使用齁辣干巴爹，另有奶蛋相关抖音评论写欧拉，嘎巴爹。只支持同组候选；没有用户声音样本，不能确认欧拉一定指此录音或把它自动等同 JOJO 的オラ。该文件是完整句，未裁成欧拉短音。",
+      "bytes": 525196,
+      "format": "wav",
+      "codec": "pcm_s24le",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "author": "《王者荣耀》游戏语音；腾讯游戏CDN。索引发布者朝夕忆浅并非已确认录音权利人。",
+      "inspection": "source_page_read_and_public_link_followed; downloaded; ffprobe_verified; no_auditory_review",
+      "web_refs": [
+        "turn92view0",
+        "turn103view2"
+      ]
+    },
+    {
+      "id": "mai_ryuenbu_original",
+      "title": "龙炎舞｜不知火舞原游戏语音",
+      "aliases": [
+        "りゅうえんぶ",
+        "Ryūenbu",
+        "Ryuenbu",
+        "流哎恩布"
+      ],
+      "category": "game_voice_source_reference",
+      "variant": "original_game_voice_明媚烈焰_untouched_download",
+      "source_urls": [
+        "https://zuiqu.net/928.html",
+        "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497342319735.wav",
+        "https://news.17173.com/content/03252026/110314583.shtml"
+      ],
+      "download_url": "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497342319735.wav",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/phonetics/original_voice/mai_ryuenbu_original.wav",
+      "sha256": "ec8b280f8dc670a3c9640fef015d30668e381e7b1ac48e2174785c69bf5369fd",
+      "duration_seconds": 1.008209,
+      "rights_note": "未发现该音频的开放许可。公开可访问的腾讯游戏CDN文件不等于开源、免版权或可商用素材；语音索引站的转载/侵权删除声明亦非授权。按原游戏录音来源对照存档，录音及角色相关权利仍需另核。",
+      "match_status": "related_game_voice_reference",
+      "listened": false,
+      "notes": "同一明媚烈焰语音集；奶蛙模组出现丢人不，但此处未强行认定该空耳一定对应本文件。",
+      "bytes": 267508,
+      "format": "wav",
+      "codec": "pcm_s24le",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "author": "《王者荣耀》游戏语音；腾讯游戏CDN。索引发布者朝夕忆浅并非已确认录音权利人。",
+      "inspection": "source_page_read_and_public_link_followed; downloaded; ffprobe_verified; no_auditory_review",
+      "web_refs": [
+        "turn92view0",
+        "turn103view2"
+      ]
+    },
+    {
+      "id": "mai_fuusha_kuzushi_original",
+      "title": "风车崩｜不知火舞原游戏语音",
+      "aliases": [
+        "ふうしゃくずし",
+        "Fūsha kuzushi",
+        "Fuusha kuzushi"
+      ],
+      "category": "game_voice_source_reference",
+      "variant": "original_game_voice_明媚烈焰_untouched_download",
+      "source_urls": [
+        "https://zuiqu.net/928.html",
+        "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497342528711.wav",
+        "https://news.17173.com/content/03252026/110314583.shtml"
+      ],
+      "download_url": "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497342528711.wav",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/phonetics/original_voice/mai_fuusha_kuzushi_original.wav",
+      "sha256": "807192bf8293c5250f0c762685a48688e350cba22106413426d8197e8a0288ab",
+      "duration_seconds": 1.124286,
+      "rights_note": "未发现该音频的开放许可。公开可访问的腾讯游戏CDN文件不等于开源、免版权或可商用素材；语音索引站的转载/侵权删除声明亦非授权。按原游戏录音来源对照存档，录音及角色相关权利仍需另核。",
+      "match_status": "related_game_voice_reference",
+      "listened": false,
+      "notes": "同一明媚烈焰语音集，作为相邻可复用短句的原始来源对照；未确认用户特别需要此句。",
+      "bytes": 298222,
+      "format": "wav",
+      "codec": "pcm_s24le",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "author": "《王者荣耀》游戏语音；腾讯游戏CDN。索引发布者朝夕忆浅并非已确认录音权利人。",
+      "inspection": "source_page_read_and_public_link_followed; downloaded; ffprobe_verified; no_auditory_review",
+      "web_refs": [
+        "turn92view0",
+        "turn103view2"
+      ]
+    },
+    {
+      "id": "mai_yume_sakura_original",
+      "title": "梦樱｜不知火舞原游戏语音",
+      "aliases": [
+        "ゆめさくら",
+        "Yume sakura"
+      ],
+      "category": "game_voice_source_reference",
+      "variant": "original_game_voice_明媚烈焰_untouched_download",
+      "source_urls": [
+        "https://zuiqu.net/928.html",
+        "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497342713599.wav",
+        "https://news.17173.com/content/03252026/110314583.shtml"
+      ],
+      "download_url": "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497342713599.wav",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/phonetics/original_voice/mai_yume_sakura_original.wav",
+      "sha256": "36aff990c0d8d2898bcf8c2a1201fe27cbd9c4e762524d935a39813a2286b643",
+      "duration_seconds": 1.219955,
+      "rights_note": "未发现该音频的开放许可。公开可访问的腾讯游戏CDN文件不等于开源、免版权或可商用素材；语音索引站的转载/侵权删除声明亦非授权。按原游戏录音来源对照存档，录音及角色相关权利仍需另核。",
+      "match_status": "related_game_voice_reference",
+      "listened": false,
+      "notes": "同一明媚烈焰语音集，作为原始来源对照；未确认某一奶蛙热门切片采用本文件。",
+      "bytes": 323536,
+      "format": "wav",
+      "codec": "pcm_s24le",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "author": "《王者荣耀》游戏语音；腾讯游戏CDN。索引发布者朝夕忆浅并非已确认录音权利人。",
+      "inspection": "source_page_read_and_public_link_followed; downloaded; ffprobe_verified; no_auditory_review",
+      "web_refs": [
+        "turn92view0",
+        "turn103view2"
+      ]
+    },
+    {
+      "id": "mai_kachousen_original",
+      "title": "花蝶扇｜嘎jio se 的原句来源对照",
+      "aliases": [
+        "嘎jio se",
+        "嘎jio塞",
+        "卡jo森",
+        "卡脚塞",
+        "噶酒森",
+        "かちょうせん",
+        "Kachōsen",
+        "Kachousen"
+      ],
+      "category": "game_voice_source_reference",
+      "variant": "original_game_voice_明媚烈焰_untouched_download",
+      "source_urls": [
+        "https://zuiqu.net/928.html",
+        "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497345502828.wav",
+        "https://news.17173.com/content/03252026/110314583.shtml",
+        "https://gamebanana.com/mods/674684",
+        "https://www.douyin.com/video/7613786134603422821"
+      ],
+      "download_url": "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497345502828.wav",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/phonetics/original_voice/mai_kachousen_original.wav",
+      "sha256": "738e33fa09b441342cfc7afe925910100ff027df403a92ad9c1071cb04984086",
+      "duration_seconds": 0.920703,
+      "rights_note": "未发现该音频的开放许可。公开可访问的腾讯游戏CDN文件不等于开源、免版权或可商用素材；语音索引站的转载/侵权删除声明亦非授权。按原游戏录音来源对照存档，录音及角色相关权利仍需另核。",
+      "match_status": "phrase_family_supported_exact_user_recording_unconfirmed",
+      "listened": false,
+      "notes": "公开语音索引将该文件标为花蝶扇；17173 对应日语かちょうせん和空耳卡jo森；抖音帖及奶蛙模组提供相关空耳写法。未认定为用户脑中某个具体变速或混剪文件。",
+      "bytes": 244354,
+      "format": "wav",
+      "codec": "pcm_s24le",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "author": "《王者荣耀》游戏语音；腾讯游戏CDN。索引发布者朝夕忆浅并非已确认录音权利人。",
+      "inspection": "source_page_read_and_public_link_followed; downloaded; ffprobe_verified; no_auditory_review",
+      "web_refs": [
+        "turn92view0",
+        "turn103view2"
+      ]
+    },
+    {
+      "id": "mai_shinobibachi_original",
+      "title": "忍蜂｜不知火舞原游戏语音",
+      "aliases": [
+        "しのびばち",
+        "Shinobibachi"
+      ],
+      "category": "game_voice_source_reference",
+      "variant": "original_game_voice_明媚烈焰_untouched_download",
+      "source_urls": [
+        "https://zuiqu.net/928.html",
+        "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497345695585.wav",
+        "https://news.17173.com/content/03252026/110314583.shtml"
+      ],
+      "download_url": "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497345695585.wav",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/phonetics/original_voice/mai_shinobibachi_original.wav",
+      "sha256": "fe708a3367f13caaf95a4dd869289446e2960566f73ed2718ed35c951d86a2cc",
+      "duration_seconds": 1.385624,
+      "rights_note": "未发现该音频的开放许可。公开可访问的腾讯游戏CDN文件不等于开源、免版权或可商用素材；语音索引站的转载/侵权删除声明亦非授权。按原游戏录音来源对照存档，录音及角色相关权利仍需另核。",
+      "match_status": "related_game_voice_reference",
+      "listened": false,
+      "notes": "同一明媚烈焰语音集，作为原始来源对照。未自动等同其他音译名。",
+      "bytes": 367372,
+      "format": "wav",
+      "codec": "pcm_s24le",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "author": "《王者荣耀》游戏语音；腾讯游戏CDN。索引发布者朝夕忆浅并非已确认录音权利人。",
+      "inspection": "source_page_read_and_public_link_followed; downloaded; ffprobe_verified; no_auditory_review",
+      "web_refs": [
+        "turn92view0",
+        "turn103view2"
+      ]
+    },
+    {
+      "id": "mai_shiranui_kyuukyoku_original",
+      "title": "不知火究极奥义｜原游戏语音",
+      "aliases": [
+        "不知火、究極の奥義",
+        "Shiranui kyūkyoku no ōgi"
+      ],
+      "category": "game_voice_source_reference",
+      "variant": "original_game_voice_明媚烈焰_untouched_download",
+      "source_urls": [
+        "https://zuiqu.net/928.html",
+        "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497346872893.wav",
+        "https://news.17173.com/content/03252026/110314583.shtml"
+      ],
+      "download_url": "https://game.gtimg.cn/images/yxzj/zlkdatasys/audios/audio/20220412/16497346872893.wav",
+      "local_path": "/workspace/scratch/270050e67d12/research_audio/phonetics/original_voice/mai_shiranui_kyuukyoku_original.wav",
+      "sha256": "906b14303e553a0f0b15c7ddbfd4183d2f5867402acf9998f558ba44f84a4bac",
+      "duration_seconds": 2.415782,
+      "rights_note": "未发现该音频的开放许可。公开可访问的腾讯游戏CDN文件不等于开源、免版权或可商用素材；语音索引站的转载/侵权删除声明亦非授权。按原游戏录音来源对照存档，录音及角色相关权利仍需另核。",
+      "match_status": "related_game_voice_reference",
+      "listened": false,
+      "notes": "同一明媚烈焰语音集，作为原始来源对照。",
+      "bytes": 639952,
+      "format": "wav",
+      "codec": "pcm_s24le",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "author": "《王者荣耀》游戏语音；腾讯游戏CDN。索引发布者朝夕忆浅并非已确认录音权利人。",
+      "inspection": "source_page_read_and_public_link_followed; downloaded; ffprobe_verified; no_auditory_review",
+      "web_refs": [
+        "turn92view0",
+        "turn103view2"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "duration_seconds": null,
+      "listened": false,
+      "id": "naiwa_gamebanana_mod_audio_index",
+      "title": "NaiWa 大量出没｜Deadlock 奶蛙语音模组",
+      "aliases": [
+        "噶酒森",
+        "嘎嘎滴辣虾",
+        "齁辣干巴爹",
+        "安迪",
+        "丢人不",
+        "哈哈哈"
+      ],
+      "category": "ecology_usage_index",
+      "variant": "game_mod_reused_meme_audio",
+      "source_urls": [
+        "https://gamebanana.com/mods/674684",
+        "https://gamebanana.com/mods/license/674684"
+      ],
+      "rights_note": "提交页面对该模组标注 Creative Commons Attribution-NonCommercial-NoDerivs 4.0 Unported License。此处仅记录上传者对该模组作品的标注，不推定覆盖腾讯/SNK原录音、其他来源音频或角色IP；尚未核验包内授权链，不能作为可商用或可自由再剪辑音频包。",
+      "match_status": "explicit_naiwa_use_in_creator_description_not_auditioned",
+      "notes": "NightLord233 的模组修改 Dynamo 技能语音和图标，描述明确列出相关空耳；无角色模型。公开列出ZIP文件nawa_pak50_dir_bf496.zip。web直开为JS空壳，搜索索引可见完整说明，普通HTTP请求403后未绕过；仅索引，未下载ZIP。",
+      "author": "NightLord233",
+      "format": "ZIP（页面所列，未下载）",
+      "web_refs": [
+        "turn98search0"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "duration_seconds": null,
+      "listened": false,
+      "id": "douyin_gajiaose_gagadilaxia_usage",
+      "title": "嘎jio塞与嘎嘎迪拉塞｜抖音原帖线索",
+      "aliases": [
+        "嘎jio塞",
+        "嘎嘎迪拉塞",
+        "吼啦"
+      ],
+      "category": "usage_evidence_index",
+      "variant": "short_video_music_usage",
+      "source_urls": [
+        "https://www.douyin.com/video/7613786134603422821"
+      ],
+      "rights_note": "原帖及音轨授权状态未知；未下载。",
+      "match_status": "caption_phrase_cooccurrence_no_audio_comparison",
+      "notes": "搜索结果中的原帖标题同时包含两种空耳与雷霆火舞爻进行曲标签。这是短视频使用线索，并不证明Qobuz同名录音就是用户所指的声音。只读取搜索摘要，未播放。",
+      "author": "雪饼饼Bing（搜索结果显示）",
+      "web_refs": [
+        "turn55search15",
+        "turn70search3"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "duration_seconds": null,
+      "listened": false,
+      "id": "douyin_oula_egg_comment",
+      "title": "欧拉，嘎巴爹｜奶蛋语境中的候选证据",
+      "aliases": [
+        "欧拉",
+        "嘎巴爹"
+      ],
+      "category": "usage_evidence_index",
+      "variant": "comment_reference_only",
+      "source_urls": [
+        "https://www.douyin.com/video/7685242593709804243"
+      ],
+      "rights_note": "页面及音轨授权未知；未下载。",
+      "match_status": "candidate_phrase_cooccurrence_only_not_audio_match",
+      "notes": "抖音视频搜索索引可见奶蛋语境评论：我害怕/奶蛋回答欧拉，嘎巴爹。证据来自评论文本，不是已核听的原视频语音，不可据此确认欧拉音源。",
+      "author": null,
+      "web_refs": [
+        "turn93search5",
+        "turn94search0"
+      ]
+    },
+    {
+      "download_url": null,
+      "local_path": null,
+      "sha256": null,
+      "duration_seconds": 122.0,
+      "listened": false,
+      "id": "qobuz_leiting_huawu_named_release",
+      "title": "雷霆火舞爻进行曲｜同名正式音乐发行候选",
+      "aliases": [
+        "雷霆火舞爻进行曲"
+      ],
+      "category": "named_music_release_index",
+      "variant": "music_remix_candidate_plus_instrumental",
+      "source_urls": [
+        "https://www.qobuz.com/nz-en/album/-/sft2e60nctc7g",
+        "https://www.douyin.com/video/7613786134603422821"
+      ],
+      "rights_note": "付费音乐商店发行，未购买、未下载；未发现开放许可。零DRM或购买可下载并不等于取得视频配乐、二创或商用许可。",
+      "match_status": "hashtag_and_title_link_candidate_exact_recording_unconfirmed",
+      "notes": "Qobuz商品页列原曲与伴奏各2分02秒、24-bit/48kHz立体声、艺人杨凯升、词曲建 杨、混音杨建、独立发行。抖音原帖使用同名标签；没有试听或用户样本，不能把标题匹配当作同一录音确认。",
+      "author": "杨凯升；词曲：建 杨；混音：杨建（商品页）",
+      "format": "页面标24-bit/48kHz；实际下载格式未确定",
+      "web_refs": [
+        "turn103view0",
+        "turn104view1"
+      ]
+    }
+  ],
+  "supplementary_internal_files": {
+    "raw_download_manifest": "/workspace/scratch/270050e67d12/research_audio/phonetics/original_voice_manifest.json",
+    "resolved_public_links": "/workspace/scratch/270050e67d12/research_audio/phonetics/mai_original_resolved.json"
+  },
+  "research_notes": [
+    "曾作自动波形对照，但相关值较低，不能证明精确同源；该实验未用于提高match_status，亦不作为声学核听。",
+    "未将仅字面相近的透玻歌曲嘎嘎滴辣虾或欧比头两只安迪直接认定为所需短音；未下载这些候选。"
+  ]
+}

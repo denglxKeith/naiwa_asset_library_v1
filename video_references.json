@@ -1,0 +1,104 @@
+[
+  {
+    "id": "BV1WXgV66EjY",
+    "title": "选择奶鼠还是奶蛋？【AI全民制作人】",
+    "uploader": "奶史_",
+    "published_date": "2026-08-12",
+    "url": "https://www.bilibili.com/video/BV1WXgV66EjY/",
+    "characters": [
+      "奶鼠",
+      "奶蛋"
+    ],
+    "series": "选择你的奶伴",
+    "evidence_urls": [
+      "https://www.bilibili.com/list/ml843058326?bvid=BV1WXgV66EjY&oid=117082821756863"
+    ],
+    "evidence_refs": [
+      "turn40search1",
+      "turn52view0"
+    ],
+    "verification": "B站收藏列表中作品标题、视频上传者奶史_和日期均可见。中文检索与英文重定向页显示小时不同，因此仅记录一致的发布日期。原作品直接页曾返回412。",
+    "downloaded": false,
+    "use": "动作/分镜与双角色叙事参考；保留原链接",
+    "rights_status": "未见开放素材许可"
+  },
+  {
+    "id": "BV1aN8n6sEGP",
+    "title": "选择奶蛋还是奶蛙？【AI全民制作人】",
+    "uploader": "奶史_",
+    "published_date": "2026-08-19",
+    "page_displayed_timestamp": "2026-08-19 18:12:46",
+    "url": "https://www.bilibili.com/video/BV1aN8n6sEGP/",
+    "characters": [
+      "奶蛋",
+      "奶蛙"
+    ],
+    "series": "选择你的奶伴",
+    "evidence_urls": [
+      "https://www.bilibili.com/video/BV1aN8n6sEGP/"
+    ],
+    "evidence_refs": [
+      "turn52search0"
+    ],
+    "verification": "搜索引擎收录的B站原作品记录直接显示标题、日期时间、作者奶史_和含AI生成内容；本次未播放原片。",
+    "downloaded": false,
+    "use": "角色选择叙事与双角色参考；保留原链接",
+    "rights_status": "未见开放素材许可"
+  },
+  {
+    "id": "BV14yto62ESb",
+    "title": "选择奶蛋还是奶狗？【AI全民制作人】",
+    "uploader": "奶史_",
+    "published_date": "2026-09-03",
+    "page_displayed_timestamp": "2026-09-03 19:04:21",
+    "url": "https://www.bilibili.com/video/BV14yto62ESb/",
+    "characters": [
+      "奶蛋",
+      "奶狗"
+    ],
+    "series": "选择你的奶伴",
+    "evidence_urls": [
+      "https://www.bilibili.com/video/BV14yto62ESb/"
+    ],
+    "evidence_refs": [
+      "turn52search1",
+      "turn24search8"
+    ],
+    "verification": "搜索引擎收录的B站原作品记录直接显示标题、日期时间、作者奶史_和含AI生成内容；本次未播放原片。",
+    "downloaded": false,
+    "use": "生态角色互动与镜头参考；保留原链接",
+    "rights_status": "未见开放素材许可"
+  },
+  {
+    "id": "makerworld-3427205",
+    "title": "奶蛋",
+    "role": "奶蛋",
+    "url": "https://makerworld.com/en/models/3427205-milk-egg",
+    "index_url": "https://3dfinder.io/model/makerworld/3427205?lang=en",
+    "source_url": "https://studio.tripo3d.ai/3d-model/21116bff-a74a-4e67-afb4-29dc948b0b12?invite_code=0S9S6Q",
+    "type": "3D打印模型",
+    "uploader": "user_394354671",
+    "ref": "turn26view0",
+    "license_status": "聚合页列Standard Digital File License，原站未成功访问，需核对",
+    "purpose": "几何形态参考；未核实骨骼/材质/动画适用性",
+    "priority": 2,
+    "checked_at": "2026-11-13",
+    "author_status": "上传者已由所列来源记录；不自动视为全部元素原作者",
+    "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+  },
+  {
+    "id": "makerworld-2821710",
+    "title": "奶龙 奶鼠版",
+    "role": "奶鼠",
+    "url": "https://3dgo.app/models/makerworld/2821710",
+    "type": "3D打印模型",
+    "uploader": "user_2661385888",
+    "ref": "turn29view2",
+    "license_status": "聚合页Standard Digital File License，非开放许可确认",
+    "purpose": "鼠形几何参考；虽标题含奶龙但明确奶鼠版",
+    "priority": 2,
+    "checked_at": "2026-11-13",
+    "author_status": "上传者已由所列来源记录；不自动视为全部元素原作者",
+    "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+  }
+]

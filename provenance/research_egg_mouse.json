@@ -1,0 +1,490 @@
+{
+  "scope": "奶蛋、奶鼠以及关联奶蛙生态公开素材检索",
+  "checked_at": "2026-11-13",
+  "items": [
+    {
+      "id": "series-nai-dan",
+      "title": "奶蛋表情包与GIF",
+      "role": "奶蛋",
+      "url": "https://naiwahub.com/zh/series/nai-dan",
+      "type": "collection",
+      "count_reported": {
+        "static": 240,
+        "animated": 15,
+        "video": 7,
+        "total": 262
+      },
+      "ref": "turn9view1",
+      "priority": 1,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "series-nai-shu",
+      "title": "奶鼠表情包与GIF",
+      "role": "奶鼠",
+      "url": "https://naiwahub.com/zh/series/nai-shu",
+      "type": "collection",
+      "count_reported": {
+        "static": 79,
+        "animated": 25,
+        "total": 104
+      },
+      "ref": "turn9view0",
+      "priority": 1,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-0196",
+      "title": "立绘·奶蛋",
+      "role": "奶蛋",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-0196",
+      "source_url": "https://github.com/Nailong-Studio/NaiWa-Wallpaper/blob/main/emotes/%E5%A5%B6%E8%9B%99-%E7%AB%8B%E7%BB%98-%E5%A5%B6%E8%9B%8B.png",
+      "preview_url": "https://naiwahub.com/media/naiwa/dot-naiwa-0196-poster.webp",
+      "type": "PNG",
+      "dimensions": [
+        512,
+        512
+      ],
+      "ref": "turn12view0",
+      "source_ref": "turn14view0",
+      "purpose": "基础角色基准",
+      "priority": 1,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-1165",
+      "title": "奶蛋白底站姿",
+      "role": "奶蛋",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1165",
+      "source_url": "https://www.xiaohongshu.com/explore/6ad9c8b80000000031024f42",
+      "type": "WEBP",
+      "dimensions": [
+        1091,
+        1080
+      ],
+      "ref": "turn12view1",
+      "source_access": "原帖工具不可访问，聚合来源记录",
+      "purpose": "高清正面基准",
+      "priority": 1,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-1081",
+      "title": "奶蛋摇晃转身",
+      "role": "奶蛋",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1081",
+      "source_url": "https://www.qiubiaoqing.com/album/user_album/954749522037181105.html",
+      "type": "GIF",
+      "dimensions": [
+        260,
+        225
+      ],
+      "frames": 76,
+      "ref": "turn12view2",
+      "purpose": "身体摇摆与转身动作参考",
+      "source_access": "原图集403",
+      "priority": 1,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-1079",
+      "title": "奶蛋抱肚大笑",
+      "role": "奶蛋",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1079",
+      "type": "GIF",
+      "dimensions": [
+        329,
+        300
+      ],
+      "frames": 30,
+      "ref": "turn39view0",
+      "purpose": "大笑动作相位参考",
+      "priority": 1,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-1777",
+      "title": "奶蛋流两道长泪",
+      "role": "奶蛋",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1777",
+      "type": "WEBP",
+      "dimensions": [
+        976,
+        990
+      ],
+      "ref": "turn39view1",
+      "purpose": "哭泣表情",
+      "priority": 2,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-1783",
+      "title": "奶蛋吸管喝蛋奶",
+      "role": "奶蛋",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1783",
+      "type": "WEBP",
+      "dimensions": [
+        594,
+        566
+      ],
+      "ref": "turn39view2",
+      "purpose": "坐姿及持物交互",
+      "priority": 2,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-0610",
+      "title": "奶蛙抱奶蛋伸手",
+      "role": "奶蛙+奶蛋",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-0610",
+      "source_url": "https://github.com/WencueCryforme/NaiWa-Universe/blob/b717bc9980922b649815f4626c2f2b7949172d70/dist/meme/%E5%B0%8F%E5%A5%B6%E8%9B%99%E4%B8%8E%E5%A5%B6%E8%9B%8B%E7%9A%84%E7%BE%81%E7%BB%8A/%E5%B0%8F%E5%A5%B6%E8%9B%99%E6%89%8B%E6%8C%81%E5%A5%B6%E8%9B%8B%E7%9E%84%E5%87%86%E9%95%9C%E5%A4%B4.jpg",
+      "type": "JPG",
+      "dimensions": [
+        1408,
+        1409
+      ],
+      "ref": "turn39view3",
+      "source_ref": "turn40view3",
+      "purpose": "双角色交互与比例",
+      "priority": 1,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-1136",
+      "title": "奶鼠举起一只手",
+      "role": "奶鼠",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1136",
+      "source_url": "https://xn--6kr28k0gz4eq33b1t7a.com/naijia/",
+      "preview_url": "https://naiwahub.com/media/naiwa/dot-naiwa-1136-poster.webp",
+      "type": "PNG",
+      "dimensions": [
+        604,
+        700
+      ],
+      "ref": "turn12view4",
+      "purpose": "基础角色基准",
+      "priority": 1,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-1376",
+      "title": "奶鼠举手挥招呼",
+      "role": "奶鼠",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1376",
+      "source_url": "https://www.xiaohongshu.com/explore/6abb472a000000001a028614",
+      "preview_url": "https://naiwahub.com/media/naiwa/dot-naiwa-1376-poster.webp",
+      "type": "WEBP",
+      "dimensions": [
+        1148,
+        1080
+      ],
+      "ref": "turn12view3",
+      "purpose": "高清正面挥手基准",
+      "source_access": "原帖工具不可访问，聚合来源记录",
+      "priority": 1,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-1122",
+      "title": "奶鼠挥手开口笑",
+      "role": "奶鼠",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1122",
+      "source_url": "https://www.qiubiaoqing.com/album/user_album/934855172977331674.html",
+      "type": "GIF",
+      "dimensions": [
+        436,
+        500
+      ],
+      "frames": 38,
+      "ref": "turn12view5",
+      "purpose": "挥手/举双手/笑的动作",
+      "priority": 1,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-1199",
+      "title": "奶鼠比耶",
+      "role": "奶鼠",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1199",
+      "type": "WEBP",
+      "dimensions": [
+        1133,
+        1080
+      ],
+      "ref": "turn39view4",
+      "purpose": "比耶表情姿势",
+      "priority": 2,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-1211",
+      "title": "奶鼠床上抱枕",
+      "role": "奶鼠",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1211",
+      "type": "WEBP",
+      "dimensions": [
+        1080,
+        1080
+      ],
+      "ref": "turn39view5",
+      "purpose": "日常场景关键帧",
+      "priority": 2,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "dot-naiwa-1678",
+      "title": "奶鼠来源生肖系列·马形",
+      "role": "奶鼠",
+      "appearance": "马形",
+      "variant_type": "生肖/物种变形",
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1678",
+      "source_url": "https://www.xiaohongshu.com/explore/6ab78a630000000015008518",
+      "type": "WEBP",
+      "dimensions": [
+        1083,
+        1080
+      ],
+      "ref": "turn29view3",
+      "purpose": "搞怪变体与生态拓展；用户明确要求纳入，不能按马形排除",
+      "source_access": "原帖工具不可访问，聚合来源记录",
+      "priority": 1,
+      "checked_at": "2026-11-13",
+      "author_status": "未核实",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "makerworld-3427205",
+      "title": "奶蛋",
+      "role": "奶蛋",
+      "url": "https://makerworld.com/en/models/3427205-milk-egg",
+      "index_url": "https://3dfinder.io/model/makerworld/3427205?lang=en",
+      "source_url": "https://studio.tripo3d.ai/3d-model/21116bff-a74a-4e67-afb4-29dc948b0b12?invite_code=0S9S6Q",
+      "type": "3D打印模型",
+      "uploader": "user_394354671",
+      "ref": "turn26view0",
+      "license_status": "聚合页列Standard Digital File License，原站未成功访问，需核对",
+      "purpose": "几何形态参考；未核实骨骼/材质/动画适用性",
+      "priority": 2,
+      "checked_at": "2026-11-13",
+      "author_status": "上传者已由所列来源记录；不自动视为全部元素原作者",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "makerworld-2821710",
+      "title": "奶龙 奶鼠版",
+      "role": "奶鼠",
+      "url": "https://3dgo.app/models/makerworld/2821710",
+      "type": "3D打印模型",
+      "uploader": "user_2661385888",
+      "ref": "turn29view2",
+      "license_status": "聚合页Standard Digital File License，非开放许可确认",
+      "purpose": "鼠形几何参考；虽标题含奶龙但明确奶鼠版",
+      "priority": 2,
+      "checked_at": "2026-11-13",
+      "author_status": "上传者已由所列来源记录；不自动视为全部元素原作者",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "BV1WXgV66EjY",
+      "title": "选择奶鼠还是奶蛋？/深夜便利店",
+      "role": "奶鼠+奶蛋",
+      "url": "https://www.bilibili.com/video/BV1WXgV66EjY/",
+      "index_url": "https://naiwahub.com/zh/videos/BV1WXgV66EjY",
+      "type": "视频",
+      "uploader": "奶史_",
+      "ref": "turn40view1",
+      "primary_metadata_ref": "turn40search1",
+      "purpose": "双角色叙事、场景和镜头参考",
+      "access": "原B站视频412；收藏列表检索可验证作者/标题；Hub有展示版",
+      "priority": 2,
+      "checked_at": "2026-11-13",
+      "author_status": "上传者已由所列来源记录；不自动视为全部元素原作者",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "BV1xC8d6jEYw",
+      "title": "选择奶蛙还是奶鼠？/商场奇遇",
+      "role": "奶蛙+奶鼠",
+      "url": "https://www.bilibili.com/video/BV1xC8d6jEYw/",
+      "index_url": "https://naiwahub.com/zh/videos/BV1xC8d6jEYw",
+      "type": "视频",
+      "uploader": "奶史_（Hub所列）",
+      "ref": "turn40view2",
+      "douyin_related": "https://www.douyin.com/video/7678291626783370358",
+      "purpose": "双角色叙事、场景和镜头参考",
+      "access": "原B站视频412；Hub来源页已读取",
+      "priority": 2,
+      "checked_at": "2026-11-13",
+      "author_status": "上传者已由所列来源记录；不自动视为全部元素原作者",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    },
+    {
+      "id": "BV17wpF6HEqm",
+      "title": "决胜的奶蛋（Hub展示标题）",
+      "role": "奶蛋",
+      "url": "https://www.bilibili.com/video/BV17wpF6HEqm/",
+      "index_url": "https://naiwahub.com/zh/videos/BV17wpF6HEqm",
+      "type": "视频",
+      "uploader": "ZC先生V（Hub所列）",
+      "ref": "turn40view0",
+      "purpose": "特摄/对决题材",
+      "access": "原B站视频412；Hub来源页已读取",
+      "priority": 2,
+      "checked_at": "2026-11-13",
+      "author_status": "上传者已由所列来源记录；不自动视为全部元素原作者",
+      "license_status": "未见明确二创/训练/商业使用授权；NaiwaHub条款不授予第三方素材通用许可",
+      "validation": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查"
+    }
+  ],
+  "identity_notes": [
+    "奶蛋存在纯蛋形无可见四肢、短手短脚两类常见变体；应分别作版本标签，不拼为单一设定。",
+    "奶鼠的常见基准形态为黄色圆身、大圆耳、绿环眼、细长尾；来源家族归属与实际外形分开记录。",
+    "用户明确要求纳入马形等物种变形/搞怪版，dot-naiwa-1678保留奶鼠来源系列+马形标签。",
+    "湖南奶蛙大学为社区图鉴而非官方设定；Naiwa Hub为非官方整理站而非原作者。",
+    "3D打印模型不等同有骨骼、有拓扑/材质的动画模型，本次未发现可确认的奶蛋/奶鼠动画生产模型。"
+  ],
+  "licensing_evidence": {
+    "url": "https://naiwahub.com/zh/terms",
+    "ref": "turn24view1",
+    "summary": "收录和下载不代表通用商用或改编许可；网站代码许可证不适用于第三方图片。"
+  },
+  "exclusions": [
+    "真实奶鼠视频素材、奶茶鼠的想法商品",
+    "食品/蛋奶素类内容",
+    "普通原版奶龙形象，不作为本库核心"
+  ],
+  "additional_candidates": [
+    {
+      "url": "https://www.crealitycloud.cn/model-tags/%E5%A5%B6%E9%BE%99",
+      "ref": "turn34search0",
+      "notes": "可追溯塑料打印记的奶鼠/奶蛋及renke233圆润奶蛋模型；尚未定位具体模型页，不计入确认下载资产。"
+    },
+    {
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1141",
+      "ref": "turn39view6",
+      "notes": "背带裤奶鼠抱臂不高兴，504×504 GIF；页面未列多帧，暂按静态图内容标记。"
+    },
+    {
+      "url": "https://naiwahub.com/zh/memes/dot-naiwa-1143",
+      "ref": "turn39view7",
+      "notes": "粉色奶蛙抱闭眼奶鼠，交互参考。"
+    }
+  ],
+  "verified_original_videos": [
+    {
+      "id": "BV1WXgV66EjY",
+      "title": "选择奶鼠还是奶蛋？【AI全民制作人】",
+      "uploader": "奶史_",
+      "published_date": "2026-08-12",
+      "url": "https://www.bilibili.com/video/BV1WXgV66EjY/",
+      "characters": [
+        "奶鼠",
+        "奶蛋"
+      ],
+      "series": "选择你的奶伴",
+      "evidence_urls": [
+        "https://www.bilibili.com/list/ml843058326?bvid=BV1WXgV66EjY&oid=117082821756863"
+      ],
+      "evidence_refs": [
+        "turn40search1",
+        "turn52view0"
+      ],
+      "verification": "B站收藏列表中作品标题、视频上传者奶史_和日期均可见。中文检索与英文重定向页显示小时不同，因此仅记录一致的发布日期。原作品直接页曾返回412。",
+      "downloaded": false,
+      "use": "动作/分镜与双角色叙事参考；保留原链接",
+      "rights_status": "未见开放素材许可"
+    },
+    {
+      "id": "BV1aN8n6sEGP",
+      "title": "选择奶蛋还是奶蛙？【AI全民制作人】",
+      "uploader": "奶史_",
+      "published_date": "2026-08-19",
+      "page_displayed_timestamp": "2026-08-19 18:12:46",
+      "url": "https://www.bilibili.com/video/BV1aN8n6sEGP/",
+      "characters": [
+        "奶蛋",
+        "奶蛙"
+      ],
+      "series": "选择你的奶伴",
+      "evidence_urls": [
+        "https://www.bilibili.com/video/BV1aN8n6sEGP/"
+      ],
+      "evidence_refs": [
+        "turn52search0"
+      ],
+      "verification": "搜索引擎收录的B站原作品记录直接显示标题、日期时间、作者奶史_和含AI生成内容；本次未播放原片。",
+      "downloaded": false,
+      "use": "角色选择叙事与双角色参考；保留原链接",
+      "rights_status": "未见开放素材许可"
+    },
+    {
+      "id": "BV14yto62ESb",
+      "title": "选择奶蛋还是奶狗？【AI全民制作人】",
+      "uploader": "奶史_",
+      "published_date": "2026-09-03",
+      "page_displayed_timestamp": "2026-09-03 19:04:21",
+      "url": "https://www.bilibili.com/video/BV14yto62ESb/",
+      "characters": [
+        "奶蛋",
+        "奶狗"
+      ],
+      "series": "选择你的奶伴",
+      "evidence_urls": [
+        "https://www.bilibili.com/video/BV14yto62ESb/"
+      ],
+      "evidence_refs": [
+        "turn52search1",
+        "turn24search8"
+      ],
+      "verification": "搜索引擎收录的B站原作品记录直接显示标题、日期时间、作者奶史_和含AI生成内容；本次未播放原片。",
+      "downloaded": false,
+      "use": "生态角色互动与镜头参考；保留原链接",
+      "rights_status": "未见开放素材许可"
+    }
+  ]
+}

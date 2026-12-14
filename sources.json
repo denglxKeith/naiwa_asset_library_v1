@@ -1,0 +1,327 @@
+[
+  {
+    "name": "fisher-byte/NaiwaHub",
+    "url": "https://github.com/fisher-byte/NaiwaHub",
+    "kind": "来源可追溯的公开素材档案",
+    "note": "本次索引主入口；保存源文件哈希、媒体属性及逐项来源。来源记录不自动等同原创作者。",
+    "rights": "无统一媒体许可，逐项保留许可状态"
+  },
+  {
+    "name": "Nailong-Studio/NaiWa-Wallpaper",
+    "url": "https://github.com/Nailong-Studio/NaiWa-Wallpaper",
+    "kind": "图片 / GIF / 视频 / 音频 / 逐帧动画",
+    "note": "大规模结构化收集入口、姿势立绘、短视频与关键帧；可追溯上游。 已通过GitHub API树及下载assets.json核查387记录/15类别；样本与sidecar来源追踪。 它将旧名奶龙统一规范为奶蛙，需目视验型；该库自身的授权归纳有推断，仍要保留原始许可。",
+    "rights": "代码MIT；素材逐项看同名TXT。manifest中124项标MIT，263项仅写见同名.txt；本次不将整个聚合库当作IP已清权。"
+  },
+  {
+    "name": "lin-alg/NaiLoong（奶-hub）",
+    "url": "https://github.com/lin-alg/NaiLoong",
+    "kind": "PNG / JPG / GIF / WebP / 语音 / 图集",
+    "note": "比名称暗示更接近奶蛙生态，其他奶科有大量搞怪变体；来源固定到贡献者commit。 已下载全部8份分类JSON，当前共271记录：奶蛙213、奶蛋7、奶校徽22、其他29。官网搜索缓存229是旧快照。 ",
+    "rights": "README：代码MIT；引用图片商业使用需征原作者同意；仓库自带图片可随意使用但须注明来源。两类不能混为一谈。"
+  },
+  {
+    "name": "gyz6666/naiwa-static-model",
+    "url": "https://github.com/gyz6666/naiwa-static-model",
+    "kind": "BLEND / GLB / 四视图PNG",
+    "note": "镜头、视角、体型、遮挡的可编辑参考模型。 已下载模型和四视图，哈希与仓库manifest相符；解析GLB：5 meshes、0 skins、0 animations；四视图900×900。目视是奶蛙同人重建。 无骨骼和动画，不能当成现成动作模型；非经典原图的唯一标准。",
+    "rights": "LICENSE.md仅供学习、练习、非商业；不授予角色/IP权利；viewer MIT不覆盖模型。"
+  },
+  {
+    "name": "LynnShaw/naiwa-pet",
+    "url": "https://github.com/LynnShaw/naiwa-pet",
+    "kind": "MP4 / 438帧WebP / M4A",
+    "note": "经典动作时间线与关键帧参考。 API确认438帧；manifest 720×960/30fps。已下载14.6秒H264+AAC原片，首/中/末帧目视：静立、抱头大笑、笑倒。 虽有alpha，白底和边缘残留明显；不是完美抠图。",
+    "rights": "检查README和根目录未见明确素材再利用许可；待核权。"
+  },
+  {
+    "name": "ChanglinY/naiwa",
+    "url": "https://github.com/ChanglinY/naiwa",
+    "kind": "1679张PNG动作帧",
+    "note": "更丰富的动作分解候选。 实查assets/共1679 PNG/71739175字节，crawl/蹲伏/大笑/拖动/转身/坐压/起身等；两个样本已目视确为奶蛙。 README中“素材为空”过时，与当前树不符；不要仅凭README排除。部分帧有背景，不全是透明。",
+    "rights": "未见明确素材再利用许可。"
+  },
+  {
+    "name": "sandytruant/codex-pet-naiwa",
+    "url": "https://github.com/sandytruant/codex-pet-naiwa",
+    "kind": "透明WebP图集 / GIF预览",
+    "note": "像素化动画生态变体。 README明确1536×2288、8×11、每格192×208；捧腹、托腮、爬行等。 不宜作为经典3D奶蛙的形体标准。",
+    "rights": "README明确代码和宠物素材以MIT发布；角色基础IP权利另查。"
+  },
+  {
+    "name": "Maple498/nai-wa-codex-pet",
+    "url": "https://github.com/Maple498/nai-wa-codex-pet",
+    "kind": "透明WebP图集 / GIF预览",
+    "note": "有单独美术许可的状态动画。 README明确9类动作与16注视方向、192×208单格、透明无背景。 ",
+    "rights": "代码MIT；spritesheet.webp及assets中本项目制作像素/预览CC BY 4.0。"
+  },
+  {
+    "name": "TarelX/Milk-Frog",
+    "url": "https://github.com/TarelX/Milk-Frog",
+    "kind": "角色PNG / 精灵表 / 连续帧",
+    "note": "幼年奶蛙日常动作。已从固定版本保存 8 组动作的 64 张透明 PNG 帧，并保留原时间线。",
+    "rights": "Ti 在 NOTICE.md 对项目动画帧采用 MIT License。角色相关权利按实际用途核对。",
+    "revision": "8aee23b074ca1ab203dc60b0ab1146f53289cf03",
+    "license_evidence_url": "https://github.com/TarelX/Milk-Frog/blob/8aee23b074ca1ab203dc60b0ab1146f53289cf03/NOTICE.md",
+    "license_files": [
+      "appendix/TarelX__Milk-Frog/LICENSE",
+      "appendix/TarelX__Milk-Frog/NOTICE.md"
+    ]
+  },
+  {
+    "name": "liaosongjie/Codex-Voice-Input",
+    "url": "https://github.com/liaosongjie/Codex-Voice-Input",
+    "kind": "PNG动画帧 / WAV",
+    "note": "待机/大笑/倾听/躺平循环的来源；Wallpaper已聚合部分，注意重复。 已直接下载assets/pet/ASSET-NOTICE.md；作者自述源视频/动作/笑声原创，PNG与sounds/laugh.wav按MIT。 ",
+    "rights": "明确资产级MIT声明，著作/来源是作者自述。"
+  },
+  {
+    "name": "woainiunai/milk-frog-desktoppet",
+    "url": "https://github.com/woainiunai/milk-frog-desktoppet",
+    "kind": "分层PNG / 表情/眼睛/嘴/配件",
+    "note": "表情分层、键鼠手势、装扮的制作参考。 API确认frames_no_face、eyes、pupil、mouth、accessory分层文件。 ",
+    "rights": "根MIT，未见资产特别条款；不应把这一点等同原IP授权。"
+  },
+  {
+    "name": "chromoany/naiwa-icons",
+    "url": "https://github.com/chromoany/naiwa-icons",
+    "kind": "71张1024×1024PNG / 出图参考/设计规范",
+    "note": "多道具/多品牌/统一粘土风的生态作品。 已直接下载README与LICENSE全文；final-icons-1024/，包括chatgpt.png、github.png等。 RGB圆角底，不是透明角色立绘。",
+    "rights": "CC BY-NC-SA 4.0；包含品牌元素的图标还需分别处理品牌权利。"
+  },
+  {
+    "name": "busgm666-cloud/naidan-slingshot",
+    "url": "https://github.com/busgm666-cloud/naidan-slingshot",
+    "kind": "透明PNG / 程序化换色变体",
+    "note": "毛绒奶蛋、颜色/技能/道具的变体生态。 API和样本确认naidan_idle/back/blink/turn与8色技能变体；目视基础是毛绒睡帽抱枕蛋。 很多立绘来自Wallpaper上游，勿重复计数；不是经典无帽奶蛋。",
+    "rights": "已读NOTICE：代码MIT，assets/*.png与第三方笑声音频明确排除MIT，作者仅非商业同人使用。"
+  },
+  {
+    "name": "yugh6/Naiwa",
+    "url": "https://github.com/yugh6/Naiwa",
+    "kind": "原图视频素材包.nwp / WAV / MP4演示",
+    "note": "原梗形象与笑声来源线索。 README说明原视频79–500帧以30fps播放，非生成式重画；仓库含素材.nwp、预览PNG/MP4。 只作来源/待授权索引；本次未运行exe或取.nwp。",
+    "rights": "版权声明要求分享署名；短视频公开发布须先联系作者，未经许可勿用于自媒体公域传播。"
+  },
+  {
+    "name": "Marshall-Jimmy/naiwa-universe",
+    "url": "https://github.com/Marshall-Jimmy/naiwa-universe",
+    "kind": "本地化网络图 / 名画二创 / 表情工坊",
+    "note": "作品创意和场景类别参考。 README说明主图在public/images，svg仅回退；音频可能缺省，需要人确认直链。 不能把README的文化起源故事当作权威考据；有网络素材混合来源。",
+    "rights": "README非商业学习娱乐，引用图/音频权利归各自权利人；未见标准开放素材许可。"
+  },
+  {
+    "name": "NaiwaHub 奶蛙系列",
+    "url": "https://naiwahub.com/zh/series/nai-wa",
+    "kind": "公开素材档案",
+    "note": "主形象、表情、动作、艺术二创；主agent负责完整建库；核对：opened_page",
+    "rights": "单项权利多为尚未核实；保留详情页与GitHub记录"
+  },
+  {
+    "name": "湖南奶蛙大学 奶家图鉴",
+    "url": "https://xn--6kr28k0gz4eq33b1t7a.com/naijia/",
+    "kind": "角色透明PNG图集",
+    "note": "奶蛙/奶蛋/奶鼠及10个生态角色透明参考；核对：opened_page_and_downloaded_13_originals",
+    "rights": "未发现明确开放许可或原创作者；网页可公开访问"
+  },
+  {
+    "name": "湖南奶蛙大学 表情包",
+    "url": "https://xn--6kr28k0gz4eq33b1t7a.com/stickers/",
+    "kind": "23张JPG表情图",
+    "note": "日常动作、侧脸、肌肉变体、换装；标题和直链已提取；核对：opened_page_html_list_extracted;5_downloaded;3_visually_reviewed",
+    "rights": "未找到明确开放许可"
+  },
+  {
+    "name": "Milkyfrog.vip 奶蛙表情包",
+    "url": "https://milkyfrog.vip/emoji-packs",
+    "kind": "GIF/静态图图库",
+    "note": "动作和聊天反应补充；暂未批量下载；核对：opened_page;direct_http_403",
+    "rights": "站内文章限个人聊天，公开发布/商业使用需确认授权"
+  },
+  {
+    "name": "Milkyfrog.vip 奶蛙头像",
+    "url": "https://milkyfrog.vip/avatars",
+    "kind": "头像图库",
+    "note": "表情、装扮、面部参考；核对：opened_page",
+    "rights": "未发现开放许可；站内条款需核对"
+  },
+  {
+    "name": "Milkyfrog.vip 奶蛙壁纸",
+    "url": "https://milkyfrog.vip/wallpapers",
+    "kind": "壁纸图库",
+    "note": "场景构图/风格参考；核对：opened_page",
+    "rights": "未发现开放许可；站内条款需核对"
+  },
+  {
+    "name": "Milkyfrog.vip 三张GIF资料页",
+    "url": "https://milkyfrog.vip/articles/milk-frog-images",
+    "kind": "可保存GIF和尺寸说明",
+    "note": "捧手听讲882×1024、微笑300×376、跳起237×300；核对：opened_page;link_resolved;binary_not_downloaded",
+    "rights": "文章称可个人聊天，公开发布/商业用途先确认授权"
+  },
+  {
+    "name": "Milkyfrog.com 设计师与作品页",
+    "url": "https://milkyfrog.com/author",
+    "kind": "设计说明/作者联络线索",
+    "note": "视觉识别/3D建模过程/潜在授权联系；核对：opened_page",
+    "rights": "页脚保留所有权利，并提供应用/游戏使用形象的授权合作入口"
+  },
+  {
+    "name": "念因 奶娃街舞",
+    "url": "https://nailong-dance.pages.dev/",
+    "kind": "3D互动舞蹈游戏",
+    "note": "动作、涂装、舞台参考；未来可向作者核对3D和动画来源；核对：opened_page;not_played",
+    "rights": "页面欢迎制作二创视频，要求发布@念因；未发现3D模型/音乐单独许可"
+  },
+  {
+    "name": "Neta/yizhizhi 奶蛙博物馆",
+    "url": "https://neta.art/app/milk-frog-museum",
+    "kind": "公开AI二创艺术集合",
+    "note": "名画构图、场景、风格分支；应与流行原始图分开记录；核对：opened_landing_page;museum_embed_403",
+    "rights": "未找到单项开放素材许可"
+  },
+  {
+    "name": "Neta 奶蛙头像与壁纸工作流",
+    "url": "https://neta.art/explore/work/zh/milk-frog-avatar-wallpaper",
+    "kind": "48头像/透明PNG/生成流程",
+    "note": "成套变体、透明参考、可研究角色一致性流程；核对：opened_page_and_resolved_image_links",
+    "rights": "允许页面预览/下载的描述不等于商业许可；需核对站点与单项权利"
+  },
+  {
+    "name": "皮蛋表情包 奶蛙抽象动作GIF合集",
+    "url": "https://pdan.com.cn/13500.html",
+    "kind": "跑步/摔倒/骑车/踢桶GIF",
+    "note": "动作节奏/失败喜剧参考；核对：opened_page",
+    "rights": "本站部分来源网络，版权归原作者；原作者未核实"
+  },
+  {
+    "name": "memecub 奶蛙公路奔跑GIF",
+    "url": "https://memecub.com/zh/meme/0e7uuu3i1ply-ai-gif",
+    "kind": "带来源记录的GIF",
+    "note": "元数据/动作标签/来源追溯；核对：opened_page_and_resolved_original_gif_link",
+    "rights": "Web collected；版权归原作者"
+  },
+  {
+    "name": "B站 AI影视奶蛙名画制作教程",
+    "url": "https://www.bilibili.com/video/BV1pbME6yEtV",
+    "kind": "视频创作教程/创作者线索",
+    "note": "由教程索引派大星AI视觉、掂cc、泽央；参考图生视频流程；核对：search_result_excerpt;direct_open_412",
+    "rights": "未核实；含AI生成内容"
+  },
+  {
+    "name": "派大星Ai视觉 奶蛙名画视频",
+    "url": "https://www.douyin.com/video/7659235265252273146",
+    "kind": "艺术二创视频",
+    "note": "名画和奶蛙融合的视频/关键帧方向；核对：search_result_excerpt;direct_page_no_readable_content",
+    "rights": "未发现开放许可"
+  },
+  {
+    "name": "TRAE社区 奶小蛙四形态分身桌宠",
+    "url": "https://forum.trae.cn/t/topic/326596",
+    "kind": "多皮肤动画项目介绍",
+    "note": "四形态角色、透明序列帧和manifest组织经验；核对：search_result_excerpt;direct_open_timeout",
+    "rights": "未核实"
+  },
+  {
+    "name": "Diyeego/naiwa-pet",
+    "url": "https://github.com/Diyeego/naiwa-pet",
+    "kind": "音频与语音出处",
+    "note": "安迪｜奶蛙桌宠语音候选；Diyeego 短音频版",
+    "rights": "仓库 README 明确“仅用于学习交流，请勿用于商业用途”。未确认音频原始制作者或原始授权；公开仓库可下载不等于音频开放许可。"
+  },
+  {
+    "name": "DevourerM/dsh-naiwa-theme",
+    "url": "https://github.com/DevourerM/dsh-naiwa-theme",
+    "kind": "音频与语音出处",
+    "note": "奶蛙完成提示大笑；DevourerM 插件 3.631 秒版",
+    "rights": "ASSETS_NOTICE 明确：音效剪辑自网络视频；MIT 只适用于原创插件代码，不重新许可角色或第三方音视频。非商业同人项目。"
+  },
+  {
+    "name": "奶蛋",
+    "url": "https://makerworld.com/en/models/3427205-milk-egg",
+    "kind": "3D打印模型",
+    "note": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查",
+    "rights": "聚合页列Standard Digital File License，原站未成功访问，需核对"
+  },
+  {
+    "name": "奶龙 奶鼠版",
+    "url": "https://3dgo.app/models/makerworld/2821710",
+    "kind": "3D打印模型",
+    "note": "已读取所列页面元数据；本子任务未下载原文件、未逐帧视觉审查",
+    "rights": "聚合页Standard Digital File License，非开放许可确认"
+  },
+  {
+    "name": "JoeyJia02/naishu-pet",
+    "url": "https://github.com/JoeyJia02/naishu-pet",
+    "kind": "奶鼠透明动画与多方向参考",
+    "note": "保留固定提交的三份 APNG。向左迈步、待机—起跳—落地、16 方向注视均可在本库动作分解中逐帧查看。",
+    "rights": "未见明确素材许可声明，按未核实记录。",
+    "revision": "ca0781a62728e58d5ac12f077f50ec96d681293d"
+  },
+  {
+    "name": "OwlStorm · Blanket Movement 5",
+    "url": "https://freesound.org/people/OwlStorm/sounds/320143/",
+    "kind": "Freesound 动作拟音参考",
+    "note": "本库从条目的公开试听音频裁切，并转换为动作短音效。",
+    "rights": "来源文件的发布者标注 CC0 1.0。",
+    "license_evidence_url": "https://freesound.org/people/OwlStorm/sounds/320143/",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "name": "MikeFozzy98 · Cloth Footstep",
+    "url": "https://freesound.org/people/MikeFozzy98/sounds/670108/",
+    "kind": "Freesound 动作拟音参考",
+    "note": "本库从条目的公开试听音频裁切，并转换为动作短音效。",
+    "rights": "来源文件的发布者标注 CC0 1.0。",
+    "license_evidence_url": "https://freesound.org/people/MikeFozzy98/sounds/670108/",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "name": "Beussa · Page turned",
+    "url": "https://freesound.org/people/Beussa/sounds/749880/",
+    "kind": "Freesound 动作拟音参考",
+    "note": "本库从条目的公开试听音频裁切，并转换为动作短音效。",
+    "rights": "来源文件的发布者标注 CC0 1.0。",
+    "license_evidence_url": "https://freesound.org/people/Beussa/sounds/749880/",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "name": "Sess8it · BubblePopping",
+    "url": "https://freesound.org/people/Sess8it/sounds/762781/",
+    "kind": "Freesound 动作拟音参考",
+    "note": "本库从条目的公开试听音频裁切，并转换为动作短音效。",
+    "rights": "来源文件的发布者标注 CC0 1.0。",
+    "license_evidence_url": "https://freesound.org/people/Sess8it/sounds/762781/",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "name": "robbeman · mug_wood2.wav",
+    "url": "https://freesound.org/people/robbeman/sounds/495644/",
+    "kind": "Freesound 动作拟音参考",
+    "note": "本库从条目的公开试听音频裁切，并转换为动作短音效。",
+    "rights": "来源文件的发布者标注 CC0 1.0。",
+    "license_evidence_url": "https://freesound.org/people/robbeman/sounds/495644/",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "name": "橡皮糖还可以 · 屋顶上的东南山与各场景合集",
+    "url": "https://www.bilibili.com/video/BV1kpQPByEEk/",
+    "kind": "音频来源复查",
+    "note": "收藏夹已定位到此原帖，9 个分 P 各有音频文件。",
+    "rights": "逐项权利记录见音频详情。"
+  },
+  {
+    "name": "NightLord233 · NaiWa 大量出没",
+    "url": "https://gamebanana.com/mods/674684",
+    "kind": "音频来源复查",
+    "note": "校验发布 ZIP，并从作者的模组包导出 6 段独立技能音轨。",
+    "rights": "逐项权利记录见音频详情。"
+  },
+  {
+    "name": "殷正洋 · 東南苦行山",
+    "url": "https://www.kugou.com/mixsong/132m0e8b.html",
+    "kind": "音频来源复查",
+    "note": "原唱录音与公开播放器元数据经核对。",
+    "rights": "逐项权利记录见音频详情。"
+  }
+]
